@@ -67,5 +67,5 @@ The game ends when the player loses all three baskets.
 
 ## Sample Concept Art:
 
-![Concept art for Apple Picker game](CSG-3023/.github/wiki/imgs/concept-ApplePicker.png)
+![Concept art for Apple Picker game](wiki/imgs/concept-ApplePicker.png)
 ---
