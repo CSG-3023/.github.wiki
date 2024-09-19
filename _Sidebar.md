@@ -1,3 +1,6 @@
+## CSG 3023
+  - [Syllabus]()
+  - [Courses Polices]()
 ## Exercises 
 ### 01 Apple Picker
   - [Overview](01-Apple-Picker)
