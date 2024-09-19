@@ -1,4 +1,4 @@
-### Exercises 
+## Exercises 
 ### 01 Apple Picker
   - [Overview](01-Apple-Picker)
   - [Game Design Brief]()
@@ -8,4 +8,4 @@
   - [Game Design Brief]()
   - [Instructions]()
 
-### Game Design Challenges
+## Game Design Challenges
