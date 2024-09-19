@@ -1,6 +1,6 @@
 ## Module Exercise 01
 
-### EXERCISE OVERVIEW
+### Exercise Overview
 For this exercise, we'll be working through the Apple Picker collection game in chapter 29. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
 
 > [!NOTE]
@@ -11,13 +11,13 @@ For this exercise, we'll be working through the Apple Picker collection game in 
 - Identify the key features and mechanics required for gameplay.
 - Develop a plan for implementing those features and mechanics.
 
-### 1. CONCEPT STAGE: IDEA GENERATION
+### 1. Concept Stage: Idea Generation
 In the game production pipeline, one of the main deliverables of the Concept Stage is the **game design brief**. This document serves as a summary of the overall game design document, providing an overview of the key elements that need to be created and developed.
 
 Before moving on to the Pre-Production stage, the development team should review the game design brief to ensure a clear understanding of what needs to be developed for the prototype.
 
 ---
-# GAME DESIGN BRIEF
+# Game Design Brief
 ## Overview
 **Title:** Apple Picker
 
@@ -70,7 +70,7 @@ The game ends when the player loses all three baskets.
 
 ---
 
-### 2. PRE-PRODUCTION: PLANNING
+### 2. Pre-Production: Planning
 
 After reviewing the game design brief, the development team begins mapping out the core game mechanics using flow charts. **Flow charts** are visual diagrams that depict the sequence of steps and decisions within a system. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
 
@@ -80,7 +80,7 @@ Below are the flowcharts provided in the text that illustrate the mechanics for 
 |--------|-------|------------|
 |<img src="https://github.com/user-attachments/assets/ef5d8843-2028-4f59-8ea0-f2f5ddd3eac8" width="65%" height="65%" alt="Basket Flowchart"/>|         <img src="https://github.com/user-attachments/assets/8b4ecc1e-87da-4656-9134-4d11a990e300" width="65%" height="65%" alt="Apple Flowchart"/> | <img src="https://github.com/user-attachments/assets/94cb0101-f6d4-4860-a0d8-754725fc7d8b" width="50%" height="50%" alt="Apple Flowchart"/>|
 
-### 3. PRE-PRODUCTION: PROTOTYPING
+### 3. Pre-Production: Prototyping
 
 Once we have a solid understanding of how our game will work, it's time to start building! The goal of this phase is to focus on functionality, getting the core gameplay elements working smoothly and efficiently.
 
