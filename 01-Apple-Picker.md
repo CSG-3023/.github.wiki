@@ -66,6 +66,26 @@ Apple Picker is a 2D action game where players control a basket to catch falling
 The game ends when the player loses all three baskets.
 
 ## Sample Concept Art:
+![Concept art for ApplePicker](https://github.com/user-attachments/assets/7c55e6d7-4689-40f9-b380-848159396dbe)
 
-![Concept art for Apple Picker game](wiki/imgs/concept-ApplePicker.png)
 ---
+
+### 2. PRE-PRODUCTION: PLANNING
+
+After reviewing the game design brief, the development team begins mapping out the core game mechanics using flow charts. **Flow charts** are visual diagrams that depict the sequence of steps and decisions within a system. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
+
+Below are the flowcharts provided in the text that illustrate the mechanics for the main game objects in our game. 
+
+| **Basket** | **Apple** | **Apple Tree** |
+|--------|-------|------------|
+|<img src="https://github.com/user-attachments/assets/ef5d8843-2028-4f59-8ea0-f2f5ddd3eac8" width="65%" height="65%" alt="Basket Flowchart"/>|         <img src="https://github.com/user-attachments/assets/8b4ecc1e-87da-4656-9134-4d11a990e300" width="65%" height="65%" alt="Apple Flowchart"/> | <img src="https://github.com/user-attachments/assets/94cb0101-f6d4-4860-a0d8-754725fc7d8b" width="50%" height="50%" alt="Apple Flowchart"/>|
+
+### 3. PRE-PRODUCTION: PROTOTYPING
+
+Once we have a solid understanding of how our game will work, it's time to start building! The goal of this phase is to focus on functionality, getting the core gameplay elements working smoothly and efficiently.
+
+As you progress through this stage, keep in mind that additional features can be added later if time permits. This might include enhanced graphics or sound effects to further enhance the gaming experience.
+
+> [!IMPORTANT]
+> Before starting this project read through the [**ASSIGNMENT GUIDELINES**](https://github.com/csg-utulsa/.github/wiki/ASSIGNMENT-GUIDELINES).
+
