@@ -1,4 +1,4 @@
-## Exercise 02
+## Module Exercise 02
 
 ### Overview
 
