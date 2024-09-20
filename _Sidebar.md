@@ -8,7 +8,7 @@
   - [Instructions]()
 ### 02 Mission Demolition
   - [Overview](02-Mission-Demolition)
-  - [Game Design Brief]()
+  - [Game Design Brief](02-Mission-Demolition-Brief)
   - [Instructions]()
 
 ## Game Design Challenges
