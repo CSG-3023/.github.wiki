@@ -11,7 +11,7 @@ Mission Demolition is a physics-based action game where players use a slingshot 
 
 ## Game Level Requirements
 
-- Minimum of 1 level featuring a castle structure.
+- Minimum of 3 level featuring a castle structure.
 - Heads Up Display (HUD) that displays the number of shots taken and remaining.
 - Camera management to track the projectile and castle.
 - Randomized cloud positions for added variety between attempts.
