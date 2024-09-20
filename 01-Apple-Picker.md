@@ -38,5 +38,5 @@ As you progress through this stage, keep in mind that additional features can be
 > [!IMPORTANT]
 > Before starting this project read through the [**ASSIGNMENT GUIDELINES**](https://github.com/csg-utulsa/.github/wiki/ASSIGNMENT-GUIDELINES).
 
-### :arrow_right: Continue to [**exercise instructions**]()
+### Continue to [**exercise instructions** :arrow_right:]()
 
