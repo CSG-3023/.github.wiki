@@ -20,7 +20,7 @@ By following these steps, you'll be able to:
 In the game production pipeline, a key deliverable of the Concept Stage is the **game design brief**. This document summarizes the overall game design, highlighting the essential elements that need to be created and developed. It is crucial for everyone involved in the production, to review and fully understand the details and objectives outlined in the brief. This understanding will provide a solid foundation for your work and ensure clarity on what needs to be developed for the prototype.
 
 > [!IMPORTANT]
->Review the the [**Apple Picker Game Design Brief**](01-Apple-Picker-Brief) thoroughly before moving on to the Pre-Production stage. **Skipping this step could lead to misunderstandings later in the development process**.
+>Review the the [**Mission Demolition Game Design Brief**](02-Mission-Demolition-Brief) thoroughly before moving on to the Pre-Production stage. **Skipping this step could lead to misunderstandings later in the development process**.
 
 ## 2. Pre-Production: Planning :clipboard:
 
