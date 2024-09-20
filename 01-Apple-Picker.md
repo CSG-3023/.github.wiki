@@ -17,6 +17,7 @@ In the game production pipeline, one of the main deliverables of the Concept Sta
 > [!IMPORTANT]
 > Review the [**Apple Picker Game Design Brief**](01-Apple-Picker-Brief) before moving on to the Pre-Production stage.
 
+
 ### 2. Pre-Production: Planning
 
 After reviewing the game design brief, the development team begins mapping out the core game mechanics using flow charts. **Flow charts** are visual diagrams that depict the sequence of steps and decisions within a system. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
