@@ -1,0 +1,117 @@
+# INSTRUCTIONS - Apple Picker Exercise
+
+## PROJECT SETUP
+
+1. **Accept the GitHub classroom assignment** in the course LMS.
+
+2. Using GitHub Desktop, **clone assignment repository** to begin work.
+
+## COMPLETE CHAPTER 29
+
+> [!CAUTION]
+> **DO NOT FOLLOW THE BOOK EXACTLY**. Read through the assignment instructions carefully before starting. Some steps and requirements have been revised or added to the original exercise in the book. You must follow the instructions provided here to complete the assignment correctly. Skipping these instructions or solely relying on the book may result in missing key details and losing points. Make sure to check all requirements to ensure your work meets the updated criteria.
+
+1. Subscribe and refer to the **instructor's book notes in green**, which outline the required changes and specific instructions.
+
+2. **Apply proper organization** of assets in folders and naming conventions.
+
+3. Use the `CSG Template > C# Script with Comments` for the base script template. 
+   - Make sure to include all required script comments properly updating them throughout.
+
+## IMPLEMENT VERSION CONTROL
+4. **Create a new branch based on the `main` and name this branch `art`.**
+   - Complete all pages relevant to creating art for the prototype.
+   - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+      - For example, `"Apple Tree Creation: pages 626-627"`.
+
+5. **Push changes to GitHub:**
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - Push final commits and then **merge the `art` branch back into the `main`**.
+
+6. **Create a new branch based on the `main`, and name it `coding`.**
+   - Complete the rest of the chapter. **Ensure you reference the instructor notes throughout**.
+   - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+     - For example, `"Scoring and Reset ScoreCounter added pgs 664-667"`.
+
+7. **Push changes to GitHub:**
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - Push final commits and then **merge the `coding` branch back into `main`**.
+
+## CREATE A START AND END SCENE
+1. **Create a new branch based on the `main` and name this branch `scenes`.**
+
+2. Create a **splash scene** by creating a new scene in the `scenes` folder named `Start_SplashScreen`.
+
+> [!NOTE]
+> UI elements require a **Canvas** and **Event Listener**. Choose `Create > UI > Canvas` to add a canvas to the scene, an **Event Listener** will be auto-created when a Canvas is added to the scene.
+
+3. **Create a `Canvas` with UI Elements**
+   - Add a splash image.
+   - Add a `Start` **UI button**
+
+> [!TIP]
+> For the button **a class will be to be created needed to call the method for changing scenes**. The class name should be something like `MenuManager` and will require the `using UnityEngine.SceneManagement;` import. The class should include a method, named something like `NextScene()` that calls the Unity `SceneManager.LoadScene("LevelName");`. The class will need to be attached to the **canvas** in the scene. Then use the **onClick** component on the button to reference the **Canvas** and the NextLevel **method**.  
+
+
+6. **Open `File > Build Settings…`** in Unity and add the `Start_SplashScreen` to the build settings.
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+     - For example, `"Start Screen: Added image and functional button"`.
+
+7. Create an **end scene** by creating a new scene in the `scenes` folder named `End_GameOver`.
+
+8. **Create a `Canvas` with UI Elements**
+   - Add a splash image.
+   - Add a `RePlay` **UI button**
+   - Add a `Quit` **UI button**
+   - Add a textbox for `HighScore`
+   - Add a textbox `Final Score`
+
+> [!TIP]
+> You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
+
+9. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
+    - Test the game by running it and **verifying that all features are working correctly**.
+    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+      - For example, `"End Screen: Added Score text"`.
+
+12. **Push changes to GitHub:**
+    - Test the game by running it and **verifying that all features are working correctly**.
+    - Push final commits and then **merge the `scenes` branch back into the `main`**.
+
+## ADD THE GOLDEN APPLE
+
+1. **Create a new branch based on the `main` and name this branch `Enhancements`.**
+
+2. Open the `Level_01` scene and make the appropriate changes for creating a golden apple.
+
+3. Create a golden apple prefab.
+4. Edit the `Apple` script to include a `public int points` field:
+   - Regular apples will have 100 points.
+   - Golden apples will have 200 points.
+5. Edit the `Basket` script to add the `Apple.points` value on collision.
+6. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
+   - Test the game by running it and verifying that all features are working correctly.
+   - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. For example, `"Enhancements: Added points variable"`.
+
+## EXPORTING WEBGL BUILD
+1. **Open File > Build Settings…** in Unity, and make sure the platform is set to WebGL.
+   - Test the game by running it and verifying that all features are working correctly.
+2. Create a build folder in your GitHub Project folder (outside of the Unity Project):
+   - Set this folder as the build location.
+   - Set the compression settings in the **Project Settings > Player** tab before exporting.
+   - Zip the contents of the Build folder, do not zip the folder.
+
+## SUBMITTING THE EXERCISE
+3. **Push changes to GitHub:**
+   - Test the game by running it and verifying that all features are working correctly.
+   - Push final commits and then merge the current branch back into main.
+4. Upload the game to itch.io following the **Submitting to Itch.io** criteria:
+   - Ensure that the proper setting and requirements for the itch.io page have been met.
+5. In Harvey, you will submit:
+   - GitHub URL to the main branch.
+   - Itch.io URL to the WebGL game.
+
+
+
+
