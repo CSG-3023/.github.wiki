@@ -14,10 +14,11 @@ For this exercise, we'll be working through the **__Apple Picker collection game
 ---
 
 ## 1. Concept Stage: Idea Generation :bulb:
-In the game production pipeline, one of the main deliverables of the Concept Stage is the **game design brief**. This document serves as a summary of the overall game design document, providing an overview of the key elements that need to be created and developed. Everyone on the team including the development team should review the game design brief to ensure a clear understanding of what needs to be developed for the prototype.
+
+In the game production pipeline, a key deliverable of the Concept Stage is the **game design brief**. This document summarizes the overall game design, highlighting the essential elements that need to be created and developed. It is crucial for everyone involved in the production, to review and fully understand the details and objectives outlined in the brief. This understanding will provide a solid foundation for your work and ensure clarity on what needs to be developed for the prototype.
 
 > [!IMPORTANT]
-> Review the [**Apple Picker Game Design Brief**](01-Apple-Picker-Brief) before moving on to the Pre-Production stage.
+>Review the the [**Apple Picker Game Design Brief**](01-Apple-Picker-Brief) thoroughly before moving on to the Pre-Production stage. **Skipping this step could lead to misunderstandings later in the development process**.
 
 ## 2. Pre-Production: Planning :clipboard:
 
