@@ -1,7 +1,7 @@
-# Module Exercise 01 :apple:
+# Exercise 01 Apple Picker :apple:
 
-## Exercise Overview
-For this exercise, we'll be working through the Apple Picker collection game in chapter 29. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
+## Overview
+For this exercise, we'll be working through the **__Apple Picker collection game in chapter 29__**. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
 
 > [!NOTE]
 > The **Collection Games** are less a game genre and more of a game objective. The core mechanics revolve around the act of collecting. Collection objectives can also appear as mini-games or sub-objectives within larger games, often motivating players to set personal goals for gathering rare items.
@@ -13,14 +13,13 @@ For this exercise, we'll be working through the Apple Picker collection game in 
 
 ---
 
-## 1. Concept Stage: Idea Generation
+## 1. Concept Stage: Idea Generation :bulb:
 In the game production pipeline, one of the main deliverables of the Concept Stage is the **game design brief**. This document serves as a summary of the overall game design document, providing an overview of the key elements that need to be created and developed. Everyone on the team including the development team should review the game design brief to ensure a clear understanding of what needs to be developed for the prototype.
 
 > [!IMPORTANT]
 > Review the [**Apple Picker Game Design Brief**](01-Apple-Picker-Brief) before moving on to the Pre-Production stage.
 
-
-## 2. Pre-Production: Planning
+## 2. Pre-Production: Planning :clipboard:
 
 After reviewing the game design brief, the development team begins mapping out the core game mechanics using flow charts. **Flow charts** are visual diagrams that depict the sequence of steps and decisions within a system. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
 
@@ -30,7 +29,7 @@ Below are the flowcharts provided in the text that illustrate the mechanics for 
 | :---: | :---: | :---: |
 |<img src="https://github.com/user-attachments/assets/ef5d8843-2028-4f59-8ea0-f2f5ddd3eac8" width="85%" height="auto" alt="Basket Flowchart"/>| <img src="https://github.com/user-attachments/assets/8b4ecc1e-87da-4656-9134-4d11a990e300" width="85%" height="auto" alt="Apple Flowchart"/> | <img src="https://github.com/user-attachments/assets/94cb0101-f6d4-4860-a0d8-754725fc7d8b" width="70%" height="auto" alt="Apple Flowchart"/>|
 
-## 3. Pre-Production: Prototyping
+## 3. Pre-Production: Prototyping :triangular_ruler:
 
 Once we have a solid understanding of how our game will work, it's time to start building! The goal of this phase is to focus on functionality, getting the core gameplay elements working smoothly and efficiently.
 
