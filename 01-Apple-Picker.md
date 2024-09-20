@@ -78,7 +78,7 @@ Below are the flowcharts provided in the text that illustrate the mechanics for 
 
 | **Basket** | **Apple** | **Apple Tree** |
 | :---: | :---: | :---: |
-|<img src="https://github.com/user-attachments/assets/ef5d8843-2028-4f59-8ea0-f2f5ddd3eac8" width="65%" height="65%" alt="Basket Flowchart"/>|         <img src="https://github.com/user-attachments/assets/8b4ecc1e-87da-4656-9134-4d11a990e300" width="65%" height="65%" alt="Apple Flowchart"/> | <img src="https://github.com/user-attachments/assets/94cb0101-f6d4-4860-a0d8-754725fc7d8b" width="50%" height="50%" alt="Apple Flowchart"/>|
+|<img src="https://github.com/user-attachments/assets/ef5d8843-2028-4f59-8ea0-f2f5ddd3eac8" width="65%" height="65%" alt="Basket Flowchart"/>| <img src="https://github.com/user-attachments/assets/8b4ecc1e-87da-4656-9134-4d11a990e300" width="65%" height="65%" alt="Apple Flowchart"/> | <img src="https://github.com/user-attachments/assets/94cb0101-f6d4-4860-a0d8-754725fc7d8b" width="50%" height="50%" alt="Apple Flowchart"/>|
 
 ### 3. Pre-Production: Prototyping
 
