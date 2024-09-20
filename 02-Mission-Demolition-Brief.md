@@ -17,7 +17,7 @@ Mission Demolition is a physics-based action game where players use a slingshot 
 - **Randomized cloud** positions for added variety between attempts.
 - **A goal area** (green box) that must be hit to progress.
 - **LineRenderer** to display the projectile's trail.
-- Menu and End Scenes will be included in the final build.
+- **Menu and End Scenes** will be included in the final build.
 
 ## Game Objects
 
