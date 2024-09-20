@@ -4,7 +4,7 @@
 ## Exercises 
 ### 01 Apple Picker
   - [Overview](01-Apple-Picker)
-  - [Game Design Brief]()
+  - [Game Design Brief](01-Apple-Picker-Brief)
   - [Instructions]()
 ### 02 Mission Demolition
   - [Overview](02-Mission-Demolition)
