@@ -1,4 +1,4 @@
-# Exercise 02 Mission Demolition 
+# Exercise 02 Mission Demolition :bomb:
 
 ### Overview
 
