@@ -17,7 +17,8 @@ By following these steps, you'll be able to:
 
 In the game production pipeline, one of the main deliverables of the Concept Stage is the game design brief. This document serves as a summary of the overall game design document, providing an overview of the key elements that need to be created and developed.
 
-Before moving on to the Pre-Production stage, the development team should review the game design brief to ensure a clear understanding of what needs to be developed for the prototype.
+> [!IMPORTANT]
+> Review the [**Mission Demolition Game Design Brief**](02-Mission-Demolition-Brief) before moving on to the Pre-Production stage.
 
 ### 2. Pre-Production: Planning
 
