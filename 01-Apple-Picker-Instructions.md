@@ -88,8 +88,8 @@
 > For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it updates. However, we will still need to reset this value when the game is replayed. The best location to reset this value will be in the ApplePicker itself. Additionally, we will want the ApplePicker to now move to the end screen when all baskets are lost. 
 
 10. Update the `ApplePicker` script
-   - Add an `Awake()` script that resets the `PlayerPref` for `GameScore` to zero
-   - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
+    - Add an `Awake()` script that resets the `PlayerPref` for `GameScore` to zero
+    - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
 
 11. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
     - Test the game by running it and **verifying that all features are working correctly**.
