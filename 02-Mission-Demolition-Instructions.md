@@ -6,7 +6,7 @@
 
 2. Using GitHub Desktop, **clone assignment repository** to begin work.
 
-## COMPLETE CHAPTER 28 :orange_book:
+## COMPLETE CHAPTER 30 :orange_book:
 
 > [!CAUTION]
 > **DO NOT FOLLOW THE BOOK EXACTLY**. Read through the assignment instructions carefully before starting. Some steps and requirements have been revised or added to the original exercise in the book. You must follow the instructions provided here to complete the assignment correctly. Skipping these instructions or solely relying on the book may result in missing key details and losing points. Make sure to check all requirements to ensure your work meets the updated criteria.
