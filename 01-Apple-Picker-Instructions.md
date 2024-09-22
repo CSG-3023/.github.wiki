@@ -130,7 +130,7 @@
 
 1. **Open File > Build Settings…** in Unity, and make sure the platform is set to WebGL.
    - Open the Build Settings and set the **resolution** to
-     - Minimum of ** 640x385** or a Maximum of **1280x720** to ensure a 16:9 format that fits the webpage. 
+     - Minimum of **640x385** or a Maximum of **1280x720** to ensure a 16:9 format that fits the webpage. 
    - Choose `Build and Run` to build and preview the game
      - Create a `WebGLBuild` folder to save the build files, **this should be outside the Unity project folder**
    - Test the game in the run preview, **verifying that all features are working correctly**.
@@ -138,17 +138,25 @@
 2. Zip the contents of the `WebGLBuild` folder
    - Open `WebGLBuild` folder
    - Select all the contents of the folder, including the internal `Build` folder and other files. 
-   - Zip the selected content, and name the zip  
+   - Zip the selected content, and name the zip using the assignment naming standards. 
+     - For example if you completed the project on Sept 15th and your last name is Dent, then the zip file should be named `2024-09-15_Dent_ApplePicker.zip`
+
+> [!Warning]
+> Build files are typically large and not suited for GitHub. Unity’s `.gitignore` also excludes build files by default. Usually, these builds are saved elsewhere, but for this small project, we're placing the `WebGLBuild` folder in the root of the repository to keep related files together. This bypasses the ignore rule, though it’s not recommended. Additionally, when compressing for itch.io, avoid zipping the entire folder, as Windows creates an extra subfolder that itch.io won’t recognize. Instead, select the folder’s contents before zipping.
 
 ## SUBMITTING THE EXERCISE
 3. **Push changes to GitHub:**
-   - Test the game by running it and verifying that all features are working correctly.
-   - Push final commits and then merge the current branch back into main.
-4. Upload the game to itch.io following the **Submitting to Itch.io** criteria:
-   - Ensure that the proper setting and requirements for the itch.io page have been met.
-5. In Harvey, you will submit:
-   - GitHub URL to the main branch.
-   - Itch.io URL to the WebGL game.
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - Push final commits and ensure all branches have been **merged** back into `main`.
+
+4. Upload the game to itch.io 
+   - Following the ![**Submitting to Itch.io**]() criteria
+   - Ensure that the **proper setting and requirements are met** for the itch.io submission
+   - Ensure that the game page is **public**
+
+5. Submit the following in the course LMS:
+   - **GitHub URL** to the main branch.
+   - **Itch.io URL** to the WebGL game.
 
 
 
