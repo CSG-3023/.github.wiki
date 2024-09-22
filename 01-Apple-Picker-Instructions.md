@@ -52,7 +52,6 @@
 > [!TIP]
 > For the button **a class will be to be created needed to call the method for changing scenes**. The class name should be something like `MenuManager` and will require the `using UnityEngine.SceneManagement;` import. The class should include a method, named something like `NextScene()` that calls the Unity `SceneManager.LoadScene("LevelName");`. The class will need to be attached to the **canvas** in the scene. Then use the **onClick** component on the button to reference the **Canvas** and the NextLevel **method**.  
 
-
 6. **Open `File > Build Settings…`** in Unity and add the `Start_SplashScreen` to the build settings.
    - Test the game by running it and **verifying that all features are working correctly**.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
@@ -70,12 +69,15 @@
 > [!TIP]
 > You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
 
-9. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
+9. Update the `ApplePicker` script
+   - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
+
+10. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
     - Test the game by running it and **verifying that all features are working correctly**.
     - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
       - For example, `"End Screen: Added Score text"`.
 
-12. **Push changes to GitHub:**
+11. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `scenes` branch back into the `main`**.
 
@@ -120,13 +122,23 @@
    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
      - For example, `"Enhancements: Added golden apple"`.
 
+9. **Push changes to GitHub:**
+    - Test the game by running it and **verifying that all features are working correctly**.
+    - Push final commits and then **merge the `Enchancements` branch back into the `main`**.
+
 ## EXPORTING WEBGL BUILD
+
 1. **Open File > Build Settings…** in Unity, and make sure the platform is set to WebGL.
-   - Test the game by running it and verifying that all features are working correctly.
-2. Create a build folder in your GitHub Project folder (outside of the Unity Project):
-   - Set this folder as the build location.
-   - Set the compression settings in the **Project Settings > Player** tab before exporting.
-   - Zip the contents of the Build folder, do not zip the folder.
+   - Open the Build Settings and set the **resolution** to
+     - Minimum of ** 640x385** or a Maximum of **1280x720** to ensure a 16:9 format that fits the webpage. 
+   - Choose `Build and Run` to build and preview the game
+     - Create a `WebGLBuild` folder to save the build files, **this should be outside the Unity project folder**
+   - Test the game in the run preview, **verifying that all features are working correctly**.
+
+2. Zip the contents of the `WebGLBuild` folder
+   - Open `WebGLBuild` folder
+   - Select all the contents of the folder, including the internal `Build` folder and other files. 
+   - Zip the selected content, and name the zip  
 
 ## SUBMITTING THE EXERCISE
 3. **Push changes to GitHub:**
