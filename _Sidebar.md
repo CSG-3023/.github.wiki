@@ -5,10 +5,10 @@
 ### 01 Apple Picker
   - [Overview](01-Apple-Picker)
   - [Game Design Brief](01-Apple-Picker-Brief)
-  - [Instructions]()
+  - [Instructions](01-Apple-Picker-Instructions)
 ### 02 Mission Demolition
   - [Overview](02-Mission-Demolition)
   - [Game Design Brief](02-Mission-Demolition-Brief)
-  - [Instructions]()
+  - [Instructions](02-Mission-Demolition-Instructions)
 
 ## Game Design Challenges
