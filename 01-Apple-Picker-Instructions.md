@@ -85,7 +85,7 @@
     - Use the `PlayerPrefs` get int method and convert it to a string for displaying the score. 
 
 > [!TIP]
-> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it Updates. However, we will still need to reset this value when the game is replayed. The best location to reset this value will be in the ApplePicker itself. Additionally, we will want the ApplePicker to now move to the end screen when all baskets are lost. 
+> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it updates. However, we will still need to reset this value when the game is replayed. The best location to reset this value will be in the ApplePicker itself. Additionally, we will want the ApplePicker to now move to the end screen when all baskets are lost. 
 
 10. Update the `ApplePicker` script
    - Add an `Awake()` script that resets the `PlayerPref` for `GameScore` to zero
