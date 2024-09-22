@@ -103,16 +103,22 @@
 > In the Basket script, we use the `collideWith` variable to record the specific apple prefab we collide with. Since each apple has a point value property, we can access this using the dot notation. Instead of hardcoding the score increase with scoreCounter.score += 100;`, we can now replace it with `scoreCounter.score += collideWith.points;`, allowing us to dynamically add the points associated with the specific apple,
 
 7. Update the `AppleTree` script to drop apples
-  - Create a new `public GameObject GoldenApple;` for assigning our prefab
-  - Create another new `private GameObject _appleToDrop;` this will record which apple to drop. 
+   - Create a new `public GameObject GoldenApplePrefab;` for assigning our prefab
+   - Create another new `private GameObject _appleToDrop;` this will record which apple to drop. 
+   - Modify the `Start()` method by setting `_appleToDrop = applePrefab`
+   - Modify the `FixedUpdate()` in the `if` condition
+     - Set `_appleToDrop = GoldenApplePrefab;`
+   - Modify the `DropApple()` method
+     - Change the instantiation to now be `_appleToDrop` 
+     - Before the `invoke` call, reset the value of `_appleToDrop` to the `applePrefab`
 
+> [!NOTE]
+> There are several different methods for creating different apples and drop rates. However, in terms or rapid prototyping the method above can quickly be implemented without to much effort. Because our Apple Tree already has a chance rate for changing directions we will leverage that chance of dropping a golden apple. Once the apple is dropped we can then reset the value of the apple being dropped back to the default apple. 
 
-
-
-
-6. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
-   - Test the game by running it and verifying that all features are working correctly.
-   - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. For example, `"Enhancements: Added points variable"`.
+8. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+     - For example, `"Enhancements: Added golden apple"`.
 
 ## EXPORTING WEBGL BUILD
 1. **Open File > Build Settings…** in Unity, and make sure the platform is set to WebGL.
