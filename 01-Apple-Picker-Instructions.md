@@ -48,9 +48,18 @@
 3. **Create a `Canvas` with UI Elements**
    - Add a splash image.
    - Add a `Start` **UI button**
+   - Add a `Quit` **UI button** 
+   - Add text instructions
+
+4. Create a `MenuManager` script
+   - Create a `NextScene()` method to transition to the next scene
+   - Create a `Quit()` method to quit the application
+   - Add an `Update()` method to check if the `ESC` key is pressed
+     - if true run the `Quit()` method 
+   - Attach `MenuManger` to the `Canvas`
 
 > [!TIP]
-> For the button **a class will be to be created needed to call the method for changing scenes**. The class name should be something like `MenuManager` and will require the `using UnityEngine.SceneManagement;` import. The class should include a method, named something like `NextScene()` that calls the Unity `SceneManager.LoadScene("LevelName");`. The class will need to be attached to the **canvas** in the scene. Then use the **onClick** component on the button to reference the **Canvas** and the NextLevel **method**.  
+> The `MenuManger` is used to mange the transition between scenes. To manage scenes the script will require the `using UnityEngine.SceneManagement;` import. The `NextScene()` method should call `SceneManager.LoadScene("LevelName");` method. The **onClick** component on the button will need to be added to reference the **Canvas** and the NextLevel **method**.  
 
 6. **Open `File > Build Settings…`** in Unity and add the `Start_SplashScreen` to the build settings.
    - Test the game by running it and **verifying that all features are working correctly**.
@@ -68,6 +77,18 @@
 
 > [!TIP]
 > You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
+
+9. Modify the `ScoreCounter` script to show score on end screen
+  - Create a `PlayerPrefs` key called `GameScore` to record the score for the current game. 
+  - In the `Update()` method 
+    - Set `PlayerPrefs` for `GameScore` equal to the `score` variable 
+    - Use the `PlayerPrefs` get value and convert it to a string for displaying the score. 
+
+> [!TIP]
+> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it Updates. However, we will still need to reset this value when the game is replayed, this will happen in the 
+
+
+10. 
 
 9. Update the `ApplePicker` script
    - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
