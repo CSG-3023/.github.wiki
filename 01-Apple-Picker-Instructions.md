@@ -121,7 +121,7 @@
    - add the apple points value on collision.
 
 > [!TIP]
-> In the Basket script, we use the `collideWith` variable to record the specific apple prefab we collide with. Since each apple has a point value property, we can access this using the dot notation. Instead of hardcoding the score increase with scoreCounter.score += 100;`, we can now replace it with `scoreCounter.score += collideWith.points;`, allowing us to dynamically add the points associated with the specific apple,
+> In the Basket script, we use the `collideWith` variable to record the specific apple prefab we collide with. Since each apple has a point value property, we can access this using the dot notation. Instead of hardcoding the score increase with `scoreCounter.score += 100;`, we can now replace it with `scoreCounter.score += collideWith.points;`, allowing us to dynamically add the points associated with the specific apple,
 
 7. Update the `AppleTree` script to drop apples
    - Create a new `public GameObject GoldenApplePrefab;` for assigning our prefab
