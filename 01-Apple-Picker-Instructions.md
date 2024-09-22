@@ -83,13 +83,26 @@
 
 1. **Create a new branch based on the `main` and name this branch `Enhancements`.**
 
-2. Open the `Level_01` scene and make the appropriate changes for creating a golden apple.
+2. Open the `Level_01` scene.
 
 3. Create a golden apple prefab.
-4. Edit the `Apple` script to include a `public int points` field:
+  - Start with a duplicate of `Apple` prefab and name it `GoldenApple`
+  - Create a new material `M_GoldenApple` for this prefab
+
+4. Edit the `Apple` script
+   - Add a new `public int Points` field
+
+5. Edit the `Points` value on the prefab in the editor
    - Regular apples will have 100 points.
    - Golden apples will have 200 points.
-5. Edit the `Basket` script to add the `Apple.points` value on collision.
+
+5. Edit the `Basket` script to 
+   - add the apple points value on collision.
+
+> [!TIP]
+> Use the dot property method to get the point value of the apple. In the Basket script we using the `collideWith` variable to record the apple prefab we hit. Thus we can now replace the following line of code `scoreCounter.score += 100;` with `scoreCounter.score += collideWith.points;` 
+
+
 6. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
    - Test the game by running it and verifying that all features are working correctly.
    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. For example, `"Enhancements: Added points variable"`.
