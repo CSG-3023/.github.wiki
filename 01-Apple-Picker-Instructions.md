@@ -6,7 +6,7 @@
 
 2. Using GitHub Desktop, **clone assignment repository** to begin work.
 
-## COMPLETE CHAPTER 29
+## COMPLETE CHAPTER 29 :orange_book:
 
 > [!CAUTION]
 > **DO NOT FOLLOW THE BOOK EXACTLY**. Read through the assignment instructions carefully before starting. Some steps and requirements have been revised or added to the original exercise in the book. You must follow the instructions provided here to complete the assignment correctly. Skipping these instructions or solely relying on the book may result in missing key details and losing points. Make sure to check all requirements to ensure your work meets the updated criteria.
@@ -18,7 +18,7 @@
 3. Use the `CSG Template > C# Script with Comments` for the base script template. 
    - Make sure to include all required script comments properly updating them throughout.
 
-## IMPLEMENT VERSION CONTROL
+## IMPLEMENT VERSION CONTROL :octocat:
 4. **Create a new branch based on the `main` and name this branch `art`.**
    - Complete all pages relevant to creating art for the prototype.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
@@ -37,7 +37,7 @@
    - Test the game by running it and **verifying that all features are working correctly**.
    - Push final commits and then **merge the `coding` branch back into `main`**.
 
-## CREATE A START AND END SCENE
+## CREATE A START AND END SCENE :desktop_computer:
 1. **Create a new branch based on the `main` and name this branch `scenes`.**
 
 2. Create a **splash scene** by creating a new scene in the `scenes` folder named `Start_SplashScreen`.
@@ -79,7 +79,7 @@
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `scenes` branch back into the `main`**.
 
-## ADD THE GOLDEN APPLE
+## ADD THE GOLDEN APPLE :apple:
 
 1. **Create a new branch based on the `main` and name this branch `Enhancements`.**
 
