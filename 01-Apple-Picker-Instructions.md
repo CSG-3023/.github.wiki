@@ -85,20 +85,18 @@
     - Use the `PlayerPrefs` get value and convert it to a string for displaying the score. 
 
 > [!TIP]
-> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it Updates. However, we will still need to reset this value when the game is replayed, this will happen in the 
+> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it Updates. However, we will still need to reset this value when the game is replayed. The best location to reset this value will be in the ApplePicker itself. Additionally, we will want the ApplePicker to now move to the end screen when all baskets are lost. 
 
-
-10. 
-
-9. Update the `ApplePicker` script
+10. Update the `ApplePicker` script
+   - Add an `Awake()` script that resets the `PlayerPref` for `GameScore` to zero
    - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
 
-10. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
+11. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
     - Test the game by running it and **verifying that all features are working correctly**.
     - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
       - For example, `"End Screen: Added Score text"`.
 
-11. **Push changes to GitHub:**
+12. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `scenes` branch back into the `main`**.
 
