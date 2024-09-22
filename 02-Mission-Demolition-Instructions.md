@@ -1,4 +1,4 @@
-# INSTRUCTIONS - Apple Picker Exercise
+# INSTRUCTIONS - Mission Demolition Exercise
 
 ## PROJECT SETUP
 
