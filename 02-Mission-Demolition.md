@@ -28,10 +28,6 @@ After reviewing the game design brief, the development team begins mapping out t
 
 Below are the flowcharts provided in the text that illustrate the mechanics for the main game objects in Mission Demolition:
 
-- **Slingshot Interaction:** Flowchart detailing how the slingshot responds to mouse input and launches the projectile.
-- **Projectile Trajectory:** Flowchart showing the projectile's path and how it interacts with the castle and goal area.
-- **Level Progression:** Flowchart outlining how the game tracks shots taken, handles level transitions and manages the HUD.
-
 | **Slingshot** | **Projectile** | **FollowCam** |
 | :---: | :---: | :---: |
 |<img src="https://github.com/user-attachments/assets/6d463ef8-0bc9-4189-8596-9f7e64b93510" width="auto" height="auto" alt="Slingshot Flowchart"/>| <img src="https://github.com/user-attachments/assets/d5f63c1e-abb6-400e-bb19-9bba79025454" width="auto" height="auto" alt="Projectile Flowchart"/> | <img src="https://github.com/user-attachments/assets/25333ddd-7905-48b6-b0e3-a068d64b0651" width="auto" height="auto" alt="FollowCam Flowchart"/>|
