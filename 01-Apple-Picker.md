@@ -39,5 +39,5 @@ As you progress through this stage, keep in mind that additional features can be
 > [!CAUTION]
 > Before starting this project read through the [**ASSIGNMENT GUIDELINES**](https://github.com/csg-utulsa/.github/wiki/ASSIGNMENT-GUIDELINES).
 
-### Continue to [**exercise instructions** :arrow_right:]()
+### Continue to [**exercise instructions** :arrow_right:](01-Apple-Picker-Instructions)
 
