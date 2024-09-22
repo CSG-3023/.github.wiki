@@ -169,7 +169,7 @@
    - Push final commits and ensure all branches have been **merged** back into `main`.
 
 4. Upload the game to itch.io 
-   - Following the ![**Submitting to Itch.io**]() criteria
+   - Following the [**Submitting to Itch.io**]() criteria
    - Ensure that the **proper setting and requirements are met** for the itch.io submission
    - Ensure that the game page is **public**
 
