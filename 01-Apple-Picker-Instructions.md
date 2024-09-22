@@ -100,7 +100,14 @@
    - add the apple points value on collision.
 
 > [!TIP]
-> Use the dot property method to get the point value of the apple. In the Basket script we using the `collideWith` variable to record the apple prefab we hit. Thus we can now replace the following line of code `scoreCounter.score += 100;` with `scoreCounter.score += collideWith.points;` 
+> In the Basket script, we use the `collideWith` variable to record the specific apple prefab we collide with. Since each apple has a point value property, we can access this using the dot notation. Instead of hardcoding the score increase with scoreCounter.score += 100;`, we can now replace it with `scoreCounter.score += collideWith.points;`, allowing us to dynamically add the points associated with the specific apple,
+
+7. Update the `AppleTree` script to drop apples
+  - Create a new `public GameObject GoldenApple;` for assigning our prefab
+  - Create another new `private GameObject _appleToDrop;` this will record which apple to drop. 
+
+
+
 
 
 6. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
