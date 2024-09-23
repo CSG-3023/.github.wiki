@@ -19,7 +19,7 @@
    - Make sure to include all required script comments properly updating them throughout.
 
 ## IMPLEMENT VERSION CONTROL :octocat:
-4. **Create a new branch based on the `main` and name this branch `art`.**
+4. **Create a new branch based on the `main` and name this branch `01-art`.**
    - Complete all pages relevant to creating art for the prototype.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
       - For example, `"Mission Demolition Creation: pages 750-760"`.
@@ -28,7 +28,7 @@
    - Test the game by running it and **verifying that all features are working correctly**.
    - Push final commits and then **merge the `art` branch back into the `main`**.
 
-6. **Create a new branch based on the `main`, and name it `coding`.**
+6. **Create a new branch based on the `main`, and name it `02-coding`.**
    - Complete the rest of the chapter. **Ensure you reference the instructor notes throughout**.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
      - For example, `"Scoring and Reset ScoreCounter added pgs 664-667"`.
@@ -37,8 +37,19 @@
    - Test the game by running it and **verifying that all features are working correctly**.
    - Push final commits and then **merge the `coding` branch back into `main`**.
 
+8. Continue this process by completing the book chapter breaking each section into the following branches:
+ - 01- art 
+ - 02-codding
+ - 03-cloud-art
+ - 04-castle
+ - 05-trails
+ - 06-playable
+
+> [!IMPORTANT]
+> Remember to **COMMIT AND PUSH changes frequently**. Once you you have **completed a section without any errors**, go back to the `main` branch and **MERGE** the branch you were last working on into the `main` branch. This will keep the `main` branch constantly updated. 
+
 ## CREATE A START AND END SCENE :desktop_computer:
-1. **Create a new branch based on the `main` and name this branch `scenes`.**
+1. **Create a new branch based on the `main` and name this branch `07-scenes`.**
 
 2. Create a **splash scene** by creating a new scene in the `scenes` folder named `Start_SplashScreen`.
 
@@ -72,78 +83,96 @@
    - Add a splash image.
    - Add a `RePlay` **UI button**
    - Add a `Quit` **UI button**
-   - Add a textbox for `HighScore`
-   - Add a textbox `Final Score`
+   - Add a textbox for `Shots Taken`
+   - Add a textbox for 'Fewest Shots Taken`
 
 > [!TIP]
 > You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
 
-9. Modify the `ScoreCounter` script to show score on end screen
-  - Create a `PlayerPrefs` key called `GameScore` to record the score for the current game. 
-  - In the `Update()` method 
-    - Set `PlayerPrefs` for `GameScore` equal to the `score` variable 
-    - Use the `PlayerPrefs` get int method and convert it to a string for displaying the score. 
+9. Modify the `MissionDemolition` script to show shots taken on the end screen
+  - Create a `PlayerPrefs` key called `GameShotsTaken` to record the shots taken for the current game. 
+  - Create a `Start()` method
+    - Get the Haskey for the `GameShotsTaken` and set it equal to 0. This resets it at the start of the game. 
+  - In the `SHOT_FIREED()` method 
+    - Set `PlayerPrefs` for `GameShotsTaken` equal to the `shotsTaken` variable 
+    - Use the `PlayerPrefs` get int method and convert it to a string for displaying the Shots Taken. 
+
+10. Modify the `MissionDemolition` script to show the fewest shots taken on the end screen
+  - Create a `PlayerPrefs` key called `FewestShotsTaken` to record the fewest (of all time) shots taken, much like a high score. 
+  - In the `Start()` method
+    - Get the Haskey for the `FewestShotsTaken` equal to its recorded value. 
+  - In the `NextLevel()` method 
+    - Inside the if condition
+      - Check if `FewestShotsTaken` is greater than `GameShotsTaken`
+      - If true, set `FewestShotsTaken` equal to `GameShotsTaken`
 
 > [!TIP]
-> For the recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script. The set up here is less, since we do not need to do any checks, just create it and set it equal to the score value as it updates. However, we will still need to reset this value when the game is replayed. The best location to reset this value will be in the ApplePicker itself. Additionally, we will want the ApplePicker to now move to the end screen when all baskets are lost. 
+> For recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script in the Apple Picker game. 
 
-10. Update the `ApplePicker` script
-    - Add an `Awake()` script that resets the `PlayerPref` for `GameScore` to zero
-    - Update the `SceneManager.LoadScene("Level_01");` line to now load the `End_GameOver` scene.
 
-11. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
+11. Update the `MenuManager` script
+   - Create a method to output the `PlayerPrefs` for `GameShotsTaken` and `FewestShotsTaken` to the text boxes.
+   - Create a variable to record the textbox for which they will output to, on the `End_GameOver` level.
+
+12. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
     - Test the game by running it and **verifying that all features are working correctly**.
     - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
-      - For example, `"End Screen: Added Score text"`.
+      - For example, `"End Screen: Added Game Shots Taken"`.
 
-12. **Push changes to GitHub:**
+13. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
-    - Push final commits and then **merge the `scenes` branch back into the `main`**.
+    - Push final commits and then **merge the `07-scenes` branch back into the `main`**.
 
-## ADD THE GOLDEN APPLE :apple:
+## ADD Additional Castles :european_castle:
 
-1. **Create a new branch based on the `main` and name this branch `Enhancements`.**
+1. **Create a new branch based on the `main` and name this branch `08-Enhancements`.**
 
 2. Open the `Level_01` scene.
 
-3. Create a golden apple prefab.
-  - Start with a duplicate of `Apple` prefab and name it `GoldenApple`
-  - Create a new material `M_GoldenApple` for this prefab
+3. Create a **minimum of 3 additional castle** prefab.
+  - Castles should be more complex as the game progresses. 
 
-4. Edit the `Apple` script
-   - Add a new `public int Points` field
-
-5. Edit the `Points` value on the prefab in the editor
-   - Regular apples will have 100 points.
-   - Golden apples will have 200 points.
-
-5. Edit the `Basket` script to 
-   - add the apple points value on collision.
-
-> [!TIP]
-> In the Basket script, we use the `collideWith` variable to record the specific apple prefab we collide with. Since each apple has a point value property, we can access this using the dot notation. Instead of hardcoding the score increase with `scoreCounter.score += 100;`, we can now replace it with `scoreCounter.score += collideWith.points;`, allowing us to dynamically add the points associated with the specific apple,
-
-7. Update the `AppleTree` script to drop apples
-   - Create a new `public GameObject GoldenApplePrefab;` for assigning our prefab
-   - Create another new `private GameObject _appleToDrop;` this will record which apple to drop. 
-   - Modify the `Start()` method by setting `_appleToDrop = applePrefab`
-   - Modify the `FixedUpdate()` in the `if` condition
-     - Set `_appleToDrop = GoldenApplePrefab;`
-   - Modify the `DropApple()` method
-     - Change the instantiation to now be `_appleToDrop` 
-     - Before the `invoke` call, reset the value of `_appleToDrop` to the `applePrefab`
-
-> [!NOTE]
-> There are several different methods for creating different apples and drop rates. However, in terms or rapid prototyping the method above can quickly be implemented without to much effort. Because our Apple Tree already has a chance rate for changing directions we will leverage that chance of dropping a golden apple. Once the apple is dropped we can then reset the value of the apple being dropped back to the default apple. 
+4. Update the `Main Camera`
+   - On the `MisisonDemolition` component add the **castle prefabs** to the array
 
 8. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
    - Test the game by running it and **verifying that all features are working correctly**.
    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
-     - For example, `"Enhancements: Added golden apple"`.
+     - For example, `"Enhancements: Added castles"`.
 
 9. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `Enchancements` branch back into the `main`**.
+
+## ADD Audio Clips :sound:
+
+1. **Create a new branch based on the `main` and name this branch `08-AudioClips`.**
+
+2. Open the `Level_01` scene.
+
+3. **Import the audio clips**:
+   - Import or create **two audio clips**: one for when the projectile hits a castle and another for when it hits the goal.
+   - Save the audio clips in an `Audio` folder within your project.
+
+4. Modify the `Projectile` script
+    
+   - Add a `public AudioClip` field for both the `CastleHitSound` and `GoalHitSound` sounds.
+   - Add an `OnTriggerEnter` to play the appropriate sound based on what the projectile hits (castle or goal).
+
+> [!TIP]
+> In the `OnTriggerEnter` check the tag of the other object with an if statement. Then use the `.AudioSource.PlayClipAtPoint() ` method. `AudioSource.PlayClipAtPoint()` method plays a sound at a specific position in the game world without requiring an AudioSource to be manually attached to an object. It automatically creates a temporary AudioSource at the given position, plays the audio clip, and then destroys the AudioSource once the clip has finished playing. In this instance, we would call, for example, `AudioSource.PlayClipAtPoint(CastleHitSound, transform.position);`, this will play the `CastleHitSound` clip at the projectile's current position.
+
+5. **Update prefabs**:
+   - Go to the **Projectile** prefab and assign the castle and goal hit audio clips to the `Projectile` script.
+
+6. **Test audio**:
+   - Run the game and test that the correct sound plays when the projectile hits a castle and the goal.
+   - Adjust audio volume or effects if necessary for better sound quality and game experience.
+
+8. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
+   - Test the game by running it and **verifying that all features are working correctly**.
+   - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
+     - For example, `"Audio Clips Added"`
 
 ## EXPORTING WEBGL BUILD
 
@@ -157,7 +186,7 @@
    - Test the game in the run preview, **verifying that all features are working correctly**.
 
 > [!NOTE]
-The first scene in the build list must be the game's starting scene, which in our case is `Start_SplashScreen`. This will load by default. Since scene navigation is handled dynamically by referencing scene names, the order of the remaining scenes in the build list is irrelevant. You can reorder scenes by simply dragging and dropping them. Additionally, remove any unneeded scenes from the build list to optimize performance and reduce file size.
+> The first scene in the build list must be the game's starting scene, which in our case is `Start_SplashScreen`. This will load by default. Since scene navigation is handled dynamically by referencing scene names, the order of the remaining scenes in the build list is irrelevant. You can reorder scenes by simply dragging and dropping them. Additionally, remove any unneeded scenes from the build list to optimize performance and reduce file size.
 
 2. Zip the contents of the `WebGLBuild` folder
    - Open `WebGLBuild` folder
