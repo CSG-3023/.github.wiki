@@ -11,4 +11,9 @@
   - [Game Design Brief](02-Mission-Demolition-Brief)
   - [Instructions](02-Mission-Demolition-Instructions)
 
+### 03 Space SHMUP
+  - [Overview](03-Space-SHMUP)
+  - [Game Design Brief](03-Space-SHMUP-Brief)
+  - [Instructions](03-Space-SHMUP-Instructions)
+
 ## Game Design Challenges
