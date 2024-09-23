@@ -1,7 +1,7 @@
 # Exercise 03 Space SHMUP :rocket:
 
 ## Overview
-For this exercise, we'll be working through the Space SHMUP game in chapters 31-32. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
+For this exercise, we'll be working through the **Space SHMUP game in chapters 31-32**. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
 
 > [!NOTE]
 > The **Space Shoot 'Em Up (SHMUP) game** genre is defined by its fast-paced action, where players move their character to avoid enemy fire and shoot through waves of enemies. Classic examples **Galaga** and **Galaxian** from the 1980s, and the modern masterpiece **Ikaruga**.
