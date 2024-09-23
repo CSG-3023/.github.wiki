@@ -38,12 +38,12 @@
    - Push final commits and then **merge the `coding` branch back into `main`**.
 
 8. Continue this process by completing the book chapter breaking each section into the following branches:
- - 01- art 
- - 02-codding
- - 03-cloud-art
- - 04-castle
- - 05-trails
- - 06-playable
+ - **01- art** 
+ - **02-codding**
+ - **03-cloudArt**
+ - **04-castle**
+ - **05-trails**
+ - **06-playable**
 
 > [!IMPORTANT]
 > Remember to **COMMIT AND PUSH changes frequently**. Once you you have **completed a section without any errors**, go back to the `main` branch and **MERGE** the branch you were last working on into the `main` branch. This will keep the `main` branch constantly updated. 
@@ -83,8 +83,8 @@
    - Add a splash image.
    - Add a `RePlay` **UI button**
    - Add a `Quit` **UI button**
-   - Add a textbox for `Shots Taken`
-   - Add a textbox for 'Fewest Shots Taken`
+   - Add a textbox for `ShotsTaken`
+   - Add a textbox for `FewestShotsTaken`
 
 > [!TIP]
 > You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
@@ -125,7 +125,7 @@
 
 ## ADD Additional Castles :european_castle:
 
-1. **Create a new branch based on the `main` and name this branch `08-Enhancements`.**
+1. **Create a new branch based on the `main` and name this branch `08-enhancements`.**
 
 2. Open the `Level_01` scene.
 
@@ -142,11 +142,11 @@
 
 9. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
-    - Push final commits and then **merge the `Enchancements` branch back into the `main`**.
+    - Push final commits and then **merge the `08-enchancements` branch back into the `main`**.
 
 ## ADD Audio Clips :sound:
 
-1. **Create a new branch based on the `main` and name this branch `08-AudioClips`.**
+1. **Create a new branch based on the `main` and name this branch `09-audioClips`.**
 
 2. Open the `Level_01` scene.
 
@@ -169,10 +169,14 @@
    - Run the game and test that the correct sound plays when the projectile hits a castle and the goal.
    - Adjust audio volume or effects if necessary for better sound quality and game experience.
 
-8. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
+7. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
    - Test the game by running it and **verifying that all features are working correctly**.
    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
      - For example, `"Audio Clips Added"`
+
+8. **Push changes to GitHub:**
+    - Test the game by running it and **verifying that all features are working correctly**.
+    - Push final commits and then **merge the `09-audioClips` branch back into the `main`**.
 
 ## EXPORTING WEBGL BUILD
 
