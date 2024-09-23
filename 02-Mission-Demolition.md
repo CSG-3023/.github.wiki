@@ -2,7 +2,7 @@
 
 ### Overview
 
-For this exercise, we'll be working through the Mission Demolition physics-based game in this chapter. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
+For this exercise, we'll be working through the Mission Demolition physics-based game in **chapter 30**. Before diving into the details of the game, let's apply the stages of game production to ensure that we have a clear understanding of the game requirements and deliverables. By doing so, you'll gain valuable insights into what makes a successful game project.
 
 > [!NOTE]
 > **Physics-based games** are characterized by their reliance on real-world physics principles to drive gameplay mechanics. The core focus is on using physics interactions, such as projectile motion and collision detection, to create engaging and often challenging experiences.
