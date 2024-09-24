@@ -37,22 +37,37 @@ Your game must incorporate the following elements from your prior learning:
 - **Spawning Obstacles at Random Positions:** Introduce non-combat challenges (like obstacles) to keep the player engaged.
 - **Implementing a Start and End Screen with GUI Buttons:** Create a user interface with buttons for navigating the game, controlled by a menu manager.
 
-## ASSIGNMENT INSTRUCTIONS
+# PROJECT STAGES & DELIVERABLES
 
-Apply the stages of game production to complete this assignment.
+This project will be completed in stages, each with its own required deliverable to ensure steady progress and iterative refinement. The stages and their associated deliverables are as follows:
 
-### 1. Concept Stage: Idea Generation 💡
+## 1. Concept Stage: Idea Generation 💡
 
-   In the game production pipeline, a key deliverable of the Concept Stage is the game design brief. This document serves as a roadmap for your puzzle game, summarizing the overall design and highlighting the essential elements to be created and developed. It aligns the vision of the game among team members, ensuring everyone understands the objectives and requirements. A well-prepared brief minimizes miscommunication and keeps the development process focused and efficient.
+The first step in the game production pipeline is brainstorming and refining your game concept. During this stage, you will create a **game design brief** that serves as a roadmap for your puzzle game. This brief will summarize your overall design and highlight the essential elements that will be developed. It will help align the vision of the game among team members, ensuring clear communication and focus throughout the development process.
 
-   Begin by brainstorming ideas for your puzzle game. Consider the following:
+### Brainstorming Your Game
 
-   - What types of puzzles will engage players and provide a challenge?
-   - How can you incorporate non-combat elements into your gameplay?
-   - What is the main objective of your game, and what are the win conditions?
-   - Create a simple game design brief using the provided template.
+Begin by brainstorming ideas for your puzzle game. Consider the following guiding questions to help define your game’s concept:
 
-   **Deliverable:** A completed game design brief is required at the end of this stage to ensure clarity moving forward.
+- **What types of puzzles** will engage players and provide a meaningful challenge?
+- **Who is the target audience** for this game? Who is the ideal player, and what will appeal to them?
+- **What is the main objective** of your game? What actions must players take to succeed?
+- **What are the win conditions**? How does a player achieve success and complete the game?
+
+>[!TIP]
+> Consider creating a **player persona** for your target audience. This optional step can help narrow the scope of your game by identifying who you're designing for. A player persona provides insight into the preferences, motivations, and behaviors of your ideal player.
+
+### Focusing Your Game's Mechanics
+
+To keep your design focused, **narrow your game down to one primary mechanic** (e.g., collecting items, moving objects, pattern recognition, etc.). Limiting your puzzle to a single core mechanic will help you create a more cohesive and manageable game.
+
+### Creating the Game Design Brief
+
+Once you've brainstormed and refined your concept, you will create a **game design brief** for the game. This is the first key deliverable, and it is due **4 weeks before the final game submission**. Your instructor will review your brief and provide feedback to ensure that the game's concept fits within the scope of the assignment.
+
+The **game design brief** should be written as a **wiki page** on your project repository. Use the provided template and follow the instructions for creating a wiki page, which can be found on another page in your course materials.
+
+**Deliverable:** A completed game design brief that outlines your game’s concept, core mechanic, target player, and objectives. This brief will serve as the foundation for the rest of your project.
 
 ### 2. Pre-Production: Planning 📋
 
