@@ -105,6 +105,14 @@ After reviewing the game design brief, the development team begins mapping out t
    - Refer to these flowcharts during the development process to ensure that the gameplay mechanics are correctly implemented.
    - Adjust the flowcharts as necessary if gameplay elements evolve during prototyping.
 
+6. **Submit for Review**
+   - The **gameplay flowchart is due 3 weeks** before the final game prototype
+   - Your instructor will review the flowchart and provide feedback to **ensure that your game concept aligns with the assignment's scope**.
+
+7. **Reference the Gameplay Flowchart**
+   - Use the completed game design brief guide in the development process. 
+   - It should identify classes and methods that need to be implemented. 
+
 ## 3. Pre-Production: Prototyping 📐
 
 Once you have a solid understanding of how your puzzle game will work, it's time to start building! The goal of this phase is to focus on functionality, getting the core gameplay elements working smoothly and efficiently. Ensure that your game includes the following:
