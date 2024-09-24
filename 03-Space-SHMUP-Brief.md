@@ -55,4 +55,4 @@ Space SHMUP is a fast-paced, action-packed shoot 'em up game where players contr
 - Players aim to achieve a high score by destroying as many enemies as possible before their ship is destroyed.
 
 ## Sample Concept Art:
-![concept-SpaceSHMUP](https://github.com/user-attachments/assets/2035fb16-f948-44e0-9676-bd10a92d2ddc)
+<img src="https://github.com/user-attachments/assets/2035fb16-f948-44e0-9676-bd10a92d2ddc" width="70%" height="auto" alt="Space SHMUP Concept Art"/>
