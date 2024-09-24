@@ -1,8 +1,11 @@
 # Game Design Brief
 
 **Title:** Space SHMUP
+
 **Genre:** Shoot 'Em Up (SHMUP) , Sci-Fi  
+
 **Platform:** PC/Web  
+
 **Target Audience:** E10+, suitable for ages 10 and up.
 
 ## Game Concept
