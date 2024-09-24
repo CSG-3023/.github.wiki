@@ -17,3 +17,8 @@
   - [Instructions](03-Space-SHMUP-Instructions)
 
 ## Game Design Challenges
+
+### [GDC 01 - Puzzle Game](Puzzle-Game)
+ - Game Design Brief 
+ - System Flow Chart 
+
