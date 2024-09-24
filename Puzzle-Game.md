@@ -45,6 +45,7 @@ This project will be completed in stages, each with its **own required deliverab
 
 Details on each of the deliverables are outlined in the stages below, look for the :star: for specific details.
 
+---
 
 ## 1. Concept Stage: Idea Generation 💡
 
@@ -148,7 +149,7 @@ The first scene in the build list must be the game's starting scene, which in ou
    - Open `WebGLBuild` folder
    - Select all the contents of the folder, including the internal `Build` folder and other files. 
    - Zip the selected content, and name the zip using the assignment naming standards. 
-     - For example if you completed the project on Sept 15th and your last name is Dent, then the zip file should be named `2024-09-15_Dent_ApplePicker.zip`
+     - For example, if you completed the project on Oct 15th and your last name is Dent, then the zip file should be named `2024-10-15_Dent_PuzzleGame.zip`
 
 > [!Warning]
 > Build files are typically large and not suited for GitHub. Unity’s `.gitignore` also excludes build files by default. Usually, these builds are saved elsewhere, but for this small project, we're placing the `WebGLBuild` folder in the root of the repository to keep related files together. This bypasses the ignore rule, though it’s not recommended. Additionally, when compressing for itch.io, avoid zipping the entire folder, as Windows creates an extra subfolder that itch.io won’t recognize. Instead, select the folder’s contents before zipping.
