@@ -85,7 +85,7 @@ After reviewing the game design brief, the development team begins mapping out t
 
 ### :star: A. Creating the Main Gameplay Flowcharts
 1. **Outline the Core Gameplay Mechanics**
-   - Based on your game design brief, identify the key gameplay elements that need to be visualized.
+   - Based on your game design brief, identify the **key gameplay elements and loops**.
    - Consider how the player interacts with puzzles, how obstacles are introduced, and how feedback is given throughout the game.
 
 2. **Use Draw.io for Flowchart Creation**
