@@ -16,9 +16,23 @@
   - [Game Design Brief](03-Space-SHMUP-Brief)
   - [Instructions](03-Space-SHMUP-Instructions)
 
+### 04 Prospector Solitaire
+  - [Overview](04-Prospector-Solitaire)
+  - [Game Design Brief](04-Prospector-Solitaire-Brief)
+  - [Instructions](04-Prospector-Solitaire-Instructions)
+
+### 05 Dungeon Delver
+  - [Overview](05-Dungeon-Delver)
+  - [Game Design Brief](05-Dungeon-Delver-Brief)
+  - [Instructions](05-Dungeon-Delver-Instructions)
+
 ## Game Design Challenges
 
 ### [GDC 01 - Puzzle Game](Puzzle-Game)
+ - Game Design Brief 
+ - System Flow Chart 
+
+### [GDC 02 - Arcade Game](Arcade-Game)
  - Game Design Brief 
  - System Flow Chart 
 
