@@ -1,41 +1,70 @@
-# Game Design Challenge: Arcade Game :joystick:
+# Game Design Challenge: Arcade Shooter Game :joystick:
 
-In this assignment, you will design and develop a puzzle game that challenges players to solve non-combat events or a series of tasks to progress through levels. Your game should include two playable levels, a start scene, and an end scene, and it should take approximately 10 to 20 minutes to complete. Puzzles should require critical thinking and problem-solving, providing players with a satisfying sense of achievement upon completion.
+Design and develop a classic arcade-style shooter that focuses on s**hooting as the core mechanic**. Players must navigate through levels by overcoming obstacles or interacting with elements in the environment using the shooting mechanic. The game should include more than two levels, each offering new challenges and increasing difficulty.
 
 ### ASSIGNMENT CRITERIA
 
-- **Puzzle Definition:** The game should feature puzzles that require players to complete tasks or actions to progress. Puzzles should not be combat-based.
+- **Shooter Definition:** The game should feature ranged projectiles or abilities that allow players to interact with the environment, spawned objects, and other challenges.
 - **Game Structure:** The game must include:
-  - **Two Playable Levels:** Each level should present unique challenges.
+  - **Three Playable Levels:** Each level should be progressively more challenging
   - **Start Scene:** Introduce the game concept and mechanics.
   - **End Scene:** Provide a satisfying conclusion to the game.
 - **Art Assets:** You are allowed to use art assets that were not made in Unity. Import these assets to enhance your game's visual appeal.
 
-### TIPS FOR CREATING PUZZLES
-
-- **Simplicity:** Design puzzles that are easy to understand, with clear rules and controls.
-- **Pattern Recognition:** Ensure that patterns within the puzzle are evident so players can identify the necessary steps to solve it. Consider using colors, shapes, and common object functions.
-- **Navigation:** Implement a good user interface (UI) to facilitate smooth gameplay and puzzle navigation.
-- **Reward:** Include mechanisms that allow players to improve their skills through repeated encounters with the puzzles.
-- **No Mazes:** Avoid using mazes as they often lead to complications, especially in 3D environments. Think creatively about your puzzle design beyond traditional maze concepts.
+### Theme & Core Mechanics
+- **Shooting mechanics do not have to involve violence**
+  - Example: You are an animal trainer capturing magical creatures.
+     - Use beams of energy to catch and guide them to a sanctuary.
+     - Shooting is used to interact with creatures and solve puzzles, not for combat.
+- **Extras**: Consider incorporating additional gameplay elements such as: 
+    - Avoiding obstacles
+    - Collecting power-ups
+    - Timing-based challenges
 
 ### REQUIRED GAME MECHANICS
 
 Your game must incorporate the following elements from your prior learning:
+- **Player Controls:**
+  - **Using Input Axes**: Smoothly move the player character using the mouse or arrow keys.
+  - **Using Vector Math**: Implement projectile firing or object movement based on player input direction.
 
-- **Using Input Axes:** Smoothly move the player character for navigating the puzzles.
-- **Using Invoke():** Call a function after a specified delay to implement timed mechanics in your puzzles.
-- **Time-Based Movement of GameObjects:** Consider timing elements that affect puzzle completion.
-- **Randomizing Movement of GameObjects:** Introduce unpredictability in puzzles, such as moving platforms or characters.
-- **Using a Timer to Track Best Time:** Implement a timer that tracks how long it takes for players to solve each puzzle. Display the best times on the screen, encouraging players to improve.
-- **Working with Prefabs and Nested Prefabs:** Create reusable components for puzzle elements.
-- **Using the LineRenderer Component:** Design trails for moving objects or visual indicators for puzzle solutions.
-- **Converting a Collider to a Trigger:** Use triggers to sense player interactions with puzzle elements.
-- **Using PlayerPrefs to Track Best Times:** Save the player's best completion times across multiple sessions.
-- **Using Physics Layers:** Specify interactions between different GameObjects.
-- **Using LateUpdate():** Control player movement limits in response to puzzle dynamics.
-- **Spawning Obstacles at Random Positions:** Introduce non-combat challenges (like obstacles) to keep the player engaged.
-- **Implementing a Start and End Screen with GUI Buttons:** Create a user interface with buttons for navigating the game, controlled by a menu manager.
+- **Timed Events:**
+  - **Using Invoke()**: Create timed actions (e.g., spawning power-ups or obstacles) by calling functions after a specified delay.
+  - **Time-Based Movement of GameObjects**: Integrate moving platforms or timed obstacles to enhance gameplay dynamics.
+
+- **Randomization:**
+  - **Randomize Object Movement**: Introduce variability by randomizing the movement or spawning positions of game elements like power-ups or obstacles.
+
+- **Score Tracking:**
+  - **Display Scores**: Show the player's score and high score on-screen to encourage competition.
+  - **Using PlayerPrefs**: Track and save high scores across sessions for replayability.
+
+- **Collision Handling:**
+  - **Using Physics Layers**: Define interactions between different GameObjects (e.g., bullets, obstacles) using Physics Layers.
+  - **Trigger Colliders**: Convert colliders to triggers for sensing interactions, level completion, or progress.
+
+- **Prefabs:**
+  - **Working with Prefabs**: Create reusable components (e.g., bullets, enemies) using prefabs and nested prefabs for flexibility.
+
+- **Visual Elements:**
+  - **Using the LineRenderer Component**: Create visual trails for projectiles or indicators for gameplay elements.
+  - **Setting Texture Coordinates**: Display specific parts of images for UI elements (e.g., health bars, indicators).
+  - **Custom Resolution Settings**: Set custom resolutions for the game pane to improve player experience.
+
+- **Level Progression:**
+  - **Tracking Level Progression**: Implement systems to track and manage player progression across multiple levels.
+  - **Using LateUpdate()**: Limit player movement within defined boundaries using LateUpdate() to respond to game dynamics.
+  - **Spawning Obstacles**: Randomly spawn obstacles at intervals to maintain challenge levels.
+  - **Detecting Level Completion**: Use colliders converted to triggers for detecting level completion or transitions.
+
+- **Data Handling:**
+  - **Using Enums**: Create Enums for categorizing game states (e.g., player states, level types)
+  - **Use ScriptableObjects**: Create ScriptableObjects for managing configurable game data (e.g., enemy stats, level configurations).
+  - **Parsing JSON Data (Optional)**: Load player or level data dynamically by parsing JSON data files for advanced game features.
+
+- **User Interface:**
+  - **Create a HUD (Heads Up Display)** that will display useful information to the player. 
+  - **Implementing a Start and End Screen with GUI Buttons:** Create a user interface with buttons for navigating the game, controlled by a menu manager.
 
 ## :bangbang: DELIVERABLES
 This project will be completed in stages, each with its **own required deliverable** to ensure steady progress and iterative refinement. The deliverables include: 
@@ -49,23 +78,23 @@ Details on each of the deliverables are outlined in the stages below, look for t
 
 ## 1. Concept Stage: Idea Generation 💡
 
-The first step in the game production pipeline is brainstorming and refining your game concept. During this stage, you will create a **game design brief** that serves as a roadmap for your puzzle game. This brief will summarize your overall design and highlight the essential elements that will be developed. It will help align the vision of the game among team members, ensuring clear communication and focus throughout the development process.
+The first step in the game production pipeline is brainstorming and refining your game concept. During this stage, you will create a **game design brief** that serves as a roadmap for your arcade shooter game. This brief will summarize your overall design and highlight the essential elements that will be developed. It will help align the vision of the game among team members, ensuring clear communication and focus throughout the development process.
 
 ### A. Brainstorming Your Game
 
-Begin by brainstorming ideas for your puzzle game. Consider the following guiding questions to help define your game’s concept:
-
-- **What types of puzzles** will engage players and provide a meaningful challenge?
-- **Who is the target audience** for this game? Who is the ideal player, and what will appeal to them?
+Begin by brainstorming ideas for your arcade shooter game. Consider the following guiding questions to help define your game’s concept:
+- **Who is the target audience** for this game? Who is the ideal player, and what elements will engage them?
+- **What creative themes or narratives** can you explore that incorporate the shooting mechanic?
 - **What is the main objective** of your game? What actions must players take to succeed?
-- **What are the win conditions**? How does a player achieve success and complete the game?
+- **How will entities (such as targets, obstacles, or characters) spawn and interact with the player?** What behaviors will they exhibit, and how will players use the shooting mechanic to respond?
+- **What are the win conditions?** How does a player achieve success and complete the game?
+- **What additional gameplay elements** (such as power-ups, obstacles, or collectibles) can you include to enhance the player experience?
 
 >[!TIP]
 > Consider creating a **player persona** for your target audience. This optional step can help narrow the scope of your game by identifying who you're designing for. A player persona provides insight into the preferences, motivations, and behaviors of your ideal player.
 
 #### Focusing Your Game's Mechanics
-
-To keep your design focused, **narrow your game down to one primary mechanic** (e.g., collecting items, moving objects, pattern recognition, etc.). Limiting your puzzle to a single, core mechanic will help you create a more cohesive and manageable game.
+To keep your design focused, **ensure that your shooting mechanic is well-developed and functions as the core gameplay element**. Once you've established a solid foundation, you can consider adding additional mechanics (e.g., avoiding obstacles, collecting items, or activating switches) to enhance the gameplay. Keeping the focus on shooting will help you create a more cohesive and manageable game while allowing for creative expansions.
 
 ### :star: B. Creating the Game Design Brief
 1. **Brainstorm and Refine Your Concept**
@@ -81,12 +110,25 @@ To keep your design focused, **narrow your game down to one primary mechanic** (
    - It should inform your decisions and help ensure consistency as you move forward.
 
 ## 2. Pre-Production: Planning 📋
-After reviewing the game design brief, the development team begins mapping out the core mechanics of your puzzle game using flow charts. Flow charts are visual diagrams that depict the sequence of steps and decisions within the puzzle-solving process. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
+After reviewing the game design brief, the development team begins mapping out the core mechanics of your game using flow charts. Flow charts are visual diagrams that depict the sequence of steps and decisions within the game process. This structured approach ensures all aspects of the game mechanics are clearly understood and integrated, providing a solid foundation for development.
 
 ### :star: A. Creating the Main Gameplay Flowcharts
 1. **Outline the Core Gameplay Mechanics**
-   - Based on your game design brief, identify the **key gameplay elements and loops**.
-   - Consider how the player interacts with puzzles, how obstacles are introduced, and how feedback is given throughout the game.
+     - **Identify Core Shooting Mechanic**
+         - Define how the shooting system works, including how the player fires projectiles and interacts with the environment or obstacles.
+         - Include how player controls (movement and firing) are integrated into gameplay.
+     - **Spawn and Interaction Flow**
+         - Outline the logic for spawning enemies or obstacles.
+         - Show how objects will interact with the player and how the player can overcome them through shooting or evasion.
+     - **Timed Events and Randomization**
+         - Consider how timed events (e.g., waves of enemies or power-ups) are triggered.
+         - Integrate random elements to ensure variety, such as randomly spawning obstacles or power-ups.
+     - **Progression and Level Structure**
+         - Show how the player progresses through levels, including level transitions and difficulty scaling.
+         - Plan for tracking player progress, score, and game state (e.g., winning or losing conditions).
+     - **User Interface and Feedback**
+         - Highlight how feedback is given to the player, such as score display, health, and level progress.
+         - Include any start/end screens and the flow for navigating through menus.
 
 2. **Use Draw.io for Flowchart Creation**
    - Use [**draw.io**](https://www.draw.io/) to create visual flowcharts that represent your puzzle game’s mechanics.
