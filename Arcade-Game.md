@@ -101,7 +101,7 @@ To keep your design focused, **ensure that your shooting mechanic is well-develo
    - Generate and refine ideas for your game to establish a clear concept.
 2. **Develop Your Game Design Brief as a Wiki Page**
    - Complete a [**game design brief using the following template**](https://github.com/csg-utulsa/.github/wiki/Game-Brief-Template)
-   - Write this brief as a [**wiki page**]() in your project repository. [**See wiki instructions here**](). 
+   - Write this brief as a [**wiki page**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis) in your project repository. [**See wiki instructions here**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis). 
 3. **Submit for Review**
    - The **game design brief is due 4 weeks** before the final game prototype
    - Your instructor will review the brief and provide feedback to **ensure that your game concept aligns with the assignment's scope**.
@@ -140,7 +140,7 @@ After reviewing the game design brief, the development team begins mapping out t
    - **Feedback Flowchart:** Outline how and when the game provides feedback (e.g., visual cues, sounds) to players during puzzles.
    
 4. **Document Flowcharts in the Wiki**
-   - Post your flowcharts in a dedicated [**wiki page**]()  titled **"Gameplay Flowcharts"**.
+   - Post your flowcharts in a dedicated [**wiki page**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis)  titled **"Gameplay Flowcharts"**.
    - Include a brief description of each flowchart and how it fits into the overall game design.
 
 5. **Use Flowcharts to Guide Development**
