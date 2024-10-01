@@ -29,7 +29,7 @@
 ## Game Design Challenges
 
 ### [GDC 01 - Puzzle Game](Puzzle-Game)
- - Game Design Brief 
+ - [Game Design Brief](Puzzle-Game#star-b-creating-the-game-design-brief)
  - System Flow Chart 
 
 ### [GDC 02 - Arcade Game](Arcade-Game)
