@@ -100,7 +100,7 @@ To keep your design focused, **ensure that your shooting mechanic is well-develo
 1. **Brainstorm and Refine Your Concept**
    - Generate and refine ideas for your game to establish a clear concept.
 2. **Develop Your Game Design Brief as a Wiki Page**
-   - Complete a [**game design brief using the following template**]()
+   - Complete a [**game design brief using the following template**](https://github.com/csg-utulsa/.github/wiki/Game-Brief-Template)
    - Write this brief as a [**wiki page**]() in your project repository. [**See wiki instructions here**](). 
 3. **Submit for Review**
    - The **game design brief is due 4 weeks** before the final game prototype
