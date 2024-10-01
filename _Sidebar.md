@@ -30,7 +30,7 @@
 
 ### [GDC 01 - Puzzle Game](Puzzle-Game)
  - [Game Design Brief](Puzzle-Game#star-b-creating-the-game-design-brief)
- - System Flow Chart 
+ - [System Flow Chart](Puzzle-Game#star-b-creating-the-game-design-brief)
 
 ### [GDC 02 - Arcade Game](Arcade-Game)
  - Game Design Brief 
