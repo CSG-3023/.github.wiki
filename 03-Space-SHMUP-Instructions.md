@@ -26,9 +26,10 @@
 
 ## IMPLEMENT VERSION CONTROL :octocat:
 > [!IMPORTANT]
-> The starter file includes a few existing branches, in addition to the default `main` branch. Thes additional branches include `01-art` `02-Hero` `03-Enemey`
+> The starter file includes a few existing branches, in addition to the default `main` branch. 
+> These additional branches include `01-art` `02-hero` `03-enemey`. The `main` branch is up-to-date with `03-enemy`.
 
-4. **Create a new branch based on the `main` and name this branch `01-art`.**
+4. **Create a new branch based on the `main` and name this branch `04-spawnEnemey`.**
    - Complete all pages relevant to creating art for the prototype.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
       - For example, `"Mission Demolition Creation: pages 750-760"`.
