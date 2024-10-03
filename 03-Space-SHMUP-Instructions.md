@@ -28,7 +28,9 @@
 > [!IMPORTANT]
 > The starter file includes a few existing branches, in addition to the default `main` branch. 
 >
-> These additional branches include `01-art` `02-hero` `03-enemey`. The `main` branch is up-to-date with `03-enemy`.
+> These additional branches include `01-art` `02-hero` `03-enemy`. 
+>
+>The `main` branch is up-to-date with `03-enemy`.
 
 4. **Create a new branch based on the `main` and name this branch `04-spawnEnemey`.**
    - Complete all pages relevant to creating art for the prototype.
