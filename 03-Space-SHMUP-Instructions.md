@@ -11,6 +11,12 @@
 > [!CAUTION]
 > **DO NOT FOLLOW THE BOOK EXACTLY**. Read through the assignment instructions carefully before starting. Some steps and requirements have been revised or added to the original exercise in the book. You must follow the instructions provided here to complete the assignment correctly. Skipping these instructions or solely relying on the book may result in missing key details and losing points. Make sure to check all requirements to ensure your work meets the updated criteria.
 
+### :bangbang: STARTER FILE
+1. The provided **starter file includes all the components completed up to Code Listing 31.7: Enemy.cs**.
+   - **Begin this exercise** by reading the _**Using Bitwise Operators with System section.Flags Enums**_ section. This section provides essential insights that will be beneficial for understanding the upcoming code.
+   - Once you have finished the reading, **proceed to work on Code Listing 31.8: BoundsCheck.cs.** This code listing will help you implement boundaries for game objects effectively.
+
+### REMEMBER :memo:
 1. Subscribe and refer to the **instructor's book notes in green**, which outline the required changes and specific instructions.
 
 2. **Apply proper organization** of assets in folders and naming conventions.
@@ -19,6 +25,9 @@
    - Make sure to include all required script comments properly updating them throughout.
 
 ## IMPLEMENT VERSION CONTROL :octocat:
+> [!IMPORTANT]
+> The starter file includes a few existing branches, in addition to the default `main` branch. Thes additional branches include `01-art` `02-Hero` `03-Enemey`
+
 4. **Create a new branch based on the `main` and name this branch `01-art`.**
    - Complete all pages relevant to creating art for the prototype.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
