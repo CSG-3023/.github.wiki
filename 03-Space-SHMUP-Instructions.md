@@ -14,7 +14,7 @@
 ### :bangbang: STARTER FILE
 1. The provided **starter file includes all the components completed up to Code Listing 31.7: Enemy.cs**.
    - **Begin this exercise** by reading the _**Using Bitwise Operators with System section.Flags Enums**_ section. This section provides essential insights that will be beneficial for understanding the upcoming code.
-   - Once you have finished the reading, **proceed to work on Code Listing 31.8: BoundsCheck.cs.** This code listing will help you implement boundaries for game objects effectively.
+   - Once you have finished the reading, **proceed to work on `Code Listing 31.8: BoundsCheck.cs`.** This code listing will help you implement boundaries for game objects effectively.
 
 ### REMEMBER :memo:
 1. Subscribe and refer to the **instructor's book notes in green**, which outline the required changes and specific instructions.
@@ -24,42 +24,81 @@
 3. Use the `CSG Template > C# Script with Comments` for the base script template. 
    - Make sure to include all required script comments properly updating them throughout.
 
+
+***
+
+
+> [!TIP] 
+> #### Pink Materials Issue
+>
+> The imported package that comes with the book uses materials that were not made with the **URP** render settings.
+> 
+>**This issue has already been resolved in the starter files**. 
+>
+> However, if you encounter this in any other project, use the following steps to remedy: 
+> 1. Select all materials in the project
+> 2. Choose `Edit` then `Rendering` > `Materials` > `Convert Selected Built-In Materials to URP`
+>  <img alt="pink materials" src="https://github.com/user-attachments/assets/7eb2bb30-2fb4-4498-8fc7-78818f33176c" width="auto" height="60%">
+>
+
+*** 
+
 ## IMPLEMENT VERSION CONTROL :octocat:
 > [!IMPORTANT]
 > The starter file includes a few existing branches, in addition to the default `main` branch. 
 >
-> These additional branches include `01-art` `02-hero` `03-enemy`. 
+> These additional branches include `01-art` `02-hero` and `03-enemy`. 
 >
 >The `main` branch is up-to-date with `03-enemy`.
 
-4. **Create a new branch based on the `main` and name this branch `04-spawnEnemey`.**
-   - Complete all pages relevant to creating art for the prototype.
+4. **Create a new branch based on the `main` and name this branch `04-spawnEnemy`.**
+   - Complete all pages relevant to creating spawning enemies for the prototype.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
-      - For example, `"Mission Demolition Creation: pages 750-760"`.
+      - For example, `"Space SHMUP Completed: [Code Listing 31.17 Hero.cs] "`.
 
 5. **Push changes to GitHub:**
    - Test the game by running it and **verifying that all features are working correctly**.
-   - Push final commits and then **merge the `art` branch back into the `main`**.
+   - Push final commits and then **merge the `04-spawnEnemy` branch back into the `main`**.
 
-6. **Create a new branch based on the `main`, and name it `02-coding`.**
+6. **Create a new branch based on the `main`, and name it `05-shooting`.**
    - Complete the rest of the chapter. **Ensure you reference the instructor notes throughout**.
    - **Save and push commits** often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
-     - For example, `"Scoring and Reset ScoreCounter added pgs 664-667"`.
+     - For example, `"Space SHMUP Completed: [Code Listing 31.20 Enemy.cs] "`.
 
 7. **Push changes to GitHub:**
    - Test the game by running it and **verifying that all features are working correctly**.
-   - Push final commits and then **merge the `coding` branch back into `main`**.
-
-8. Continue this process by completing the book chapter breaking each section into the following branches:
- - **01- art** 
- - **02-codding**
- - **03-cloudArt**
- - **04-castle**
- - **05-trails**
- - **06-playable**
+   - Push final commits and then **merge the `05-shooting` branch back into `main`**.
 
 > [!IMPORTANT]
 > Remember to **COMMIT AND PUSH changes frequently**. Once you you have **completed a section without any errors**, go back to the `main` branch and **MERGE** the branch you were last working on into the `main` branch. This will keep the `main` branch constantly updated. 
+
+8. Continue this process by completing the book chapter breaking each section into the following branches:
+- **Chapter 31**
+   - **01- art** 
+   - **02-hero**
+   - **03-enemy**
+   - **`04-spawnEnemy`** (Start by createing this new branch) 
+   - **05-shooting**
+- **Chapter 32** 
+   - **06-otherEnemies**
+   - **07-weapons**
+   - **08-damage**
+   - **09-powerUps**
+   - **10-complexEnemy**
+   - **11-tuning**
+  
+> [!IMPORTANT]
+> #### Update Revision History
+>
+> The starter file includes several scripts that have already been completed.
+>
+> When updating and making changes to these scripts make sure to **Update Revision History**
+>
+> <img alt="Revision History" src="https://github.com/user-attachments/assets/eddd62b5-b2de-4c44-9be0-ce81cc318ec2" width="70%" height="auto">
+>
+
+
+
 
 ## CREATE A START AND END SCENE :desktop_computer:
 1. **Create a new branch based on the `main` and name this branch `07-scenes`.**
