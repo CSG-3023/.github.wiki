@@ -16,6 +16,11 @@
    - **Begin this exercise** by reading the _**Using Bitwise Operators with System section.Flags Enums**_ section. This section provides essential insights that will be beneficial for understanding the upcoming code.
    - Once you have finished the reading, **proceed to work on `Code Listing 31.8: BoundsCheck.cs`.** This code listing will help you implement boundaries for game objects effectively.
 
+> [!NOTE] 
+> ### Book Package
+> The imported package that comes in the book has been placed inside the **`3rdParty`** folder. This folder is designated for external packages, keeps these separate from original game assets in the project. 
+>
+
 ### REMEMBER :memo:
 1. Subscribe and refer to the **instructor's book notes in green**, which outline the required changes and specific instructions.
 
@@ -29,7 +34,7 @@
 
 
 > [!TIP] 
-> #### Pink Materials Issue
+> ### Pink Materials Issue
 >
 > The imported package that comes with the book uses materials that were not made with the **URP** render settings.
 > 
@@ -45,6 +50,7 @@
 
 ## IMPLEMENT VERSION CONTROL :octocat:
 > [!IMPORTANT]
+> ### Starter File
 > The starter file includes a few existing branches, in addition to the default `main` branch. 
 >
 > These additional branches include `01-art` `02-hero` and `03-enemy`. 
@@ -101,7 +107,7 @@
 
 
 ## CREATE A START AND END SCENE :desktop_computer:
-1. **Create a new branch based on the `main` and name this branch `07-scenes`.**
+1. **Create a new branch based on the `main` and name this branch `12-scenes`.**
 
 2. Create a **splash scene** by creating a new scene in the `scenes` folder named `Start_SplashScreen`.
 
@@ -135,87 +141,58 @@
    - Add a splash image.
    - Add a `RePlay` **UI button**
    - Add a `Quit` **UI button**
-   - Add a textbox for `ShotsTaken`
-   - Add a textbox for `FewestShotsTaken`
 
 > [!TIP]
 > You can create a new Canvas, or **copy the Canvas and Event Listener from the start scene** and modify it as needed. The 'MenuManager' class can be used for both the start and end scenes; however, instead of hardcoding the level name in the script, use a `public string LevelName` variable to store the name of the level to load.
 
-9. Modify the `MissionDemolition` script to show shots taken on the end screen
-  - Create a `PlayerPrefs` key called `GameShotsTaken` to record the shots taken for the current game. 
-  - Create a `Start()` method
-    - Get the Haskey for the `GameShotsTaken` and set it equal to 0. This resets it at the start of the game. 
-  - In the `SHOT_FIREED()` method 
-    - Set `PlayerPrefs` for `GameShotsTaken` equal to the `shotsTaken` variable 
-    - Use the `PlayerPrefs` get int method and convert it to a string for displaying the Shots Taken. 
-
-10. Modify the `MissionDemolition` script to show the fewest shots taken on the end screen
-  - Create a `PlayerPrefs` key called `FewestShotsTaken` to record the fewest (of all time) shots taken, much like a high score. 
-  - In the `Start()` method
-    - Get the Haskey for the `FewestShotsTaken` equal to its recorded value. 
-  - In the `NextLevel()` method 
-    - Inside the if condition
-      - Check if `FewestShotsTaken` is greater than `GameShotsTaken`
-      - If true, set `FewestShotsTaken` equal to `GameShotsTaken`
-
-> [!TIP]
-> For recording the game score we use `PlayerPrefs` just as we did in the `HighScore` script in the Apple Picker game. 
-
-
-11. Update the `MenuManager` script
+9. Update the `MenuManager` script
    - Create a method to output the `PlayerPrefs` for `GameShotsTaken` and `FewestShotsTaken` to the text boxes.
    - Create a variable to record the textbox for which they will output to, on the `End_GameOver` level.
 
-12. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
+10. **Open `File > Build Settings…`** in Unity and add the `End_GameOver` scene to the build settings.
     - Test the game by running it and **verifying that all features are working correctly**.
     - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
       - For example, `"End Screen: Added Game Shots Taken"`.
 
-13. **Push changes to GitHub:**
+11. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `07-scenes` branch back into the `main`**.
 
-## ADD Additional Castles :european_castle:
+## ADD Additional Weapons :gun:
 
-1. **Create a new branch based on the `main` and name this branch `08-enhancements`.**
+1. **Create a new branch based on the `main` and name this branch `13-enhancements`.**
 
-2. Open the `Level_01` scene.
+2. Define a **new weapon type** in the `Weapon` script 
+  - Define the damage-over-time behavior for the weapon:
+  - Create a firing mechanic (e.g., holding down the fire button for sustained damage).
+  - Adjust projectile visuals and behaviors to reflect the new weapon's behavior
 
-3. Create a **minimum of 3 additional castle** prefab.
-  - Castles should be more complex as the game progresses. 
-
-4. Update the `Main Camera`
-   - On the `MisisonDemolition` component add the **castle prefabs** to the array
-
-8. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
+3. **Open File > Build Settings…** in Unity, and ensure `Level_01` scene is added to the build settings.
    - Test the game by running it and **verifying that all features are working correctly**.
    - Save and push commits often using descriptive comments in the following format: `[Task Name]: [Comments include page numbers]`. 
      - For example, `"Enhancements: Added castles"`.
 
-9. **Push changes to GitHub:**
+4. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
     - Push final commits and then **merge the `08-enchancements` branch back into the `main`**.
 
 ## ADD Audio Clips :sound:
 
-1. **Create a new branch based on the `main` and name this branch `09-audioClips`.**
+1. **Create a new branch based on the `main` and name this branch `14-audio`.**
 
 2. Open the `Level_01` scene.
 
 3. **Import the audio clips**:
-   - Import or create **two audio clips**: one for when the projectile hits a castle and another for when it hits the goal.
+   - Import or create **two audio clips**: one for each weapon fire
    - Save the audio clips in an `Audio` folder within your project.
 
-4. Modify the `Projectile` script
-    
-   - Add a `public AudioClip` field for both the `CastleHitSound` and `GoalHitSound` sounds.
-   - Add an `OnTriggerEnter` to play the appropriate sound based on what the projectile hits (castle or goal).
-
-> [!TIP]
-> In the `OnTriggerEnter` check the tag of the other object with an if statement. Then use the `.AudioSource.PlayClipAtPoint() ` method. `AudioSource.PlayClipAtPoint()` method plays a sound at a specific position in the game world without requiring an AudioSource to be manually attached to an object. It automatically creates a temporary AudioSource at the given position, plays the audio clip, and then destroys the AudioSource once the clip has finished playing. In this instance, we would call, for example, `AudioSource.PlayClipAtPoint(CastleHitSound, transform.position);`, this will play the `CastleHitSound` clip at the projectile's current position.
-
-5. **Update prefabs**:
-   - Go to the **Projectile** prefab and assign the castle and goal hit audio clips to the `Projectile` script.
+4. Modify the `Weapon` script 
+   - Modify the `WeaponDefinition` class, add a field for the weapon's firing sound effect.
+   - Modify the `Weapon` class, declare an `AudioSource` to play the weapon’s sounds.
+   - Modify the `Fire()` method to trigger the sound effect when a weapon fires. 
+     - Make sure to check if the sound exists before playing it.
+   - Assign the appropriate sound effect to each weapon’s **fire sound clip* in the Unity Inspector. 
+     - For example, you can add different sound clips for the blaster, spread, and other weapon types.
 
 6. **Test audio**:
    - Run the game and test that the correct sound plays when the projectile hits a castle and the goal.
@@ -228,7 +205,7 @@
 
 8. **Push changes to GitHub:**
     - Test the game by running it and **verifying that all features are working correctly**.
-    - Push final commits and then **merge the `09-audioClips` branch back into the `main`**.
+    - Push final commits and then **merge the `14-audioClips` branch back into the `main`**.
 
 ## EXPORTING WEBGL BUILD
 
