@@ -18,7 +18,7 @@ For this exercise, we'll be working through the **Space SHMUP game in chapters 3
 In the game production pipeline, a key deliverable of the Concept Stage is the **game design brief**. This document summarizes the overall game design, highlighting the essential elements that need to be created and developed. It is crucial for everyone involved in the production, to review and fully understand the details and objectives outlined in the brief. This understanding will provide a solid foundation for your work and ensure clarity on what needs to be developed for the prototype.
 
 > [!IMPORTANT]
->Review the the [**Space SHMUP Game Design Brief**](03‐Space‐SHMUP-Brief) thoroughly before moving on to the Pre-Production stage. **Skipping this step could lead to misunderstandings later in the development process**.
+>Review the the [**Space SHMUP Game Design Brief**](03-Space-SHMUP-Brief) thoroughly before moving on to the Pre-Production stage. **Skipping this step could lead to misunderstandings later in the development process**.
 
 ## 2. Pre-Production: Planning :clipboard:
 
