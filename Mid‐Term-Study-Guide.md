@@ -1,35 +1,37 @@
 ## Game Design Concepts 
 ### 1. Definitions
-       - **Game**: A type of interactive system where players use creativity to overcome structured challenges with uncertain yet measurable outcomes.
-       - **Creative interactive challenges**: games can be viewed as creative interactive challenges, contrasting with passive experiences like stories or puzzles.
-       - **Gameplay**: Encompasses all player experiences, including challenges, choices, and consequences.
-       - **Game Balance**: The perception of consistency, fairness, and fun, is crucial for player engagement.
-       - **Game Atmosphere**: The cohesion of artwork, audio, narrative, and level design creating the desired player experience.
-       - **Gameplay Dynamics**: Influences on gameplay stemming from player actions and decisions.
-       - **Risk and Reward**
-            - **Risk**: The chance of losing for greater gain, influencing player decision-making.
-             - **Rewards**: Positive feedback for overcoming challenges, motivating ongoing engagement.
+
+- **Game**: A type of interactive system where players use creativity to overcome structured challenges with uncertain yet measurable outcomes.
+- **Creative interactive challenges**: games can be viewed as creative interactive challenges, contrasting with passive experiences like stories or puzzles.
+- **Gameplay**: Encompasses all player experiences, including challenges, choices, and consequences.
+- **Game Balance**: The perception of consistency, fairness, and fun, is crucial for player engagement.
+- **Game Atmosphere**: The cohesion of artwork, audio, narrative, and level design creating the desired player experience.
+- **Gameplay Dynamics**: Influences on gameplay stemming from player actions and decisions.
+- **Risk and Reward**
+  - **Risk**: The chance of losing for greater gain, influencing player decision-making.
+  - **Rewards**: Positive feedback for overcoming challenges, motivating ongoing engagement.
 
 ### 2. Playtesting and Prototyping
-       - **Playtesting**:
-           - **Purpose**: Assess if the game meets player experience goals like playability, enjoyment, and challenge.
-           -  **Importance**: Essential for refining mechanics and ensuring a positive player experience.
-       - **Prototyping** 
-           - **Purpose**: To test the feasibility and fun factor of the game.
-           - **Construction**: Build a representation of key gameplay and establish mechanics.
-           - **Blockout Phase**: Create a rough layout of a game level using basic geometry or placeholders.
+
+- **Playtesting**:
+   - **Purpose**: Assess if the game meets player experience goals like playability, enjoyment, and challenge.
+   -  **Importance**: Essential for refining mechanics and ensuring a positive player experience.
+- **Prototyping** 
+   - **Purpose**: To test the feasibility and fun factor of the game.
+   - **Construction**: Build a representation of key gameplay and establish mechanics.
+   - **Blockout Phase**: Create a rough layout of a game level using basic geometry or placeholders.
 
 ### 2. Game Frameworks
-       - **MDA Framework**: Focus on Mechanics, then Technology and Story, before considering Aesthetics.
-       - **Formal Game Elements**: Includes story, resources, goals, and conflict, each contributing to the game structure.
-       - **MED Framework**: Consists of Mechanics, Player Engagement, and Gameplay Dynamics.
+
+- **MDA Framework**: Focus on Mechanics, then Technology and Story, before considering Aesthetics.
+- **Formal Game Elements**: Includes story, resources, goals, and conflict, each contributing to the game structure.
+- **MED Framework**: Consists of Mechanics, Player Engagement, and Gameplay Dynamics.
 
 ### 3. Player Engagement and Interaction
-       - **Player Identification**: Influences how players interact with the game and each other, impacting design decisions.
-       - **Player Engagement**: The desire to continue playing, which can be enhanced through clear goals.
-       - **Feedback in Games**: Positive and negative responses to player choices that influence future gameplay.
-
-       - **Emergent Gameplay**: Arises from player choices and the freedom to explore, leading to unique experiences.
+- **Player Identification**: Influences how players interact with the game and each other, impacting design decisions.
+- **Player Engagement**: The desire to continue playing, which can be enhanced through clear goals.
+- **Feedback in Games**: Positive and negative responses to player choices that influence future gameplay.
+- **Emergent Gameplay**: Arises from player choices and the freedom to explore, leading to unique experiences.
 
 ## Unity Fundamentals
 ### 1. Concepts and Terminologies
