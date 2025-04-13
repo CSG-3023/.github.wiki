@@ -11,3 +11,19 @@
 - Adjusting LOD distances
 - Visualizing LOD switching
 - Considering optimization for different platforms
+
+# Unity Artist Course 02
+
+## Unity Artist Course 02-01
+- Sprite Editing for UI
+- Correcting Improperly Applied Textures
+- Understanding Texture Import Settings:  importance of configuring import settings 
+   - sprite mode (single/multiple)
+   - mesh type (full rect)
+- Utilizing the Sprite Editor
+- Nine Slicing
+- Applying Sliced and Tiled Image Types
+- Adjusting Visual Properties
+- Understanding Pixels Per Unit (PPU)
+- Iterative Refinement of UI
+- Creating Adaptive UI
