@@ -1,5 +1,6 @@
-#Unity Artist Course 01
-##Unity Artist Course 01-01
+# Unity Artist Course 01
+
+## Unity Artist Course 01-01
 
 ## Unity Artist Course 01-02
 - Setting up detailed 3D meshes in a Unity project
