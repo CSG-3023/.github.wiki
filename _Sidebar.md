@@ -4,8 +4,8 @@
 
 ## Exercises 
 - [Accepting GitHub Classroom Assignments](https://getcreativetoday.com/github-classroom-accepting-cloning-assignments/)
-- [Unity Template Repo]()
-- [Move Components]()
+- [Unity Template Repo](https://github.com/CSG-3023/.github/wiki/Unity-Template-Repo)
+- [Move Components](https://github.com/CSG-3023/.github/wiki/Move-Components)
 
 
 ## Game Design Challenges
