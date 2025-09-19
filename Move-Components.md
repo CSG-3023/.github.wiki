@@ -71,7 +71,7 @@ We will be using **Unity 6.2** and the **25fa-sandbox** repository for this exer
 
 3. Complete the **entire tutorial**, save files, close Unity.  
 
-4. *Commit** your changes and **Push** to GitHub.  
+4. **Commit** your changes and **Push** to GitHub.  
 
 ---
 
