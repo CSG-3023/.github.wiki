@@ -1,4 +1,4 @@
-# INSTRUCTIONS - Unity Movement Components
+# Unity Movement Components
 
 ## OVERVIEW
 
@@ -12,6 +12,7 @@ This assignment is designed to:
 We will be using **Unity 6.2** and the **25fa-sandbox** repository for this exercise.  
 
 ---
+# INSTRUCTIONS 
 
 ## 📁 PROJECT SETUP
 
