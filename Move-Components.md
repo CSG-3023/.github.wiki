@@ -30,10 +30,10 @@ We will be using **Unity 6.2** and the **25fa-sandbox** repository for this exer
 6. Open the scene **`Test_Move`** scene from the `Assets > Scenes > Test_Scenes` folder
    - This scene will be used to test movement components.  
 
-7. Under the **Actors** folder in the Hierarchy window and **esure** the:  
+7. Under the **Actors** folder in the Hierarchy window and **ensure** the:  
    - **RedCube** is enabled  
    - **BlueCube** is disabled  
-   - **GreenCapsule** is dsiabled  
+   - **GreenCapsule** is disabled 
 
 8. Select the **RedCube**:  
    - Make sure the `MoveTransform` component is attached.  
