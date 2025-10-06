@@ -67,7 +67,7 @@ Once you have a solid understanding of how your puzzle game will work, it's time
 
 1. **Implement Required Game Mechanics**
    - These mechanics should drive core gameplay and puzzle interaction.
-   - See [**required game mechanics**](https://github.com/CSG-3023/.github/wiki/GDC%3A-Puzzle-Game-%3Ajigsaw%3A/_edit#%EF%B8%8F-required-game-mechanics) above
+   - See [**required game mechanics**](https://github.com/CSG-3023/.github/wiki/GDC:-Puzzle-Game-:jigsaw:#%EF%B8%8F-required-game-mechanics) above
 
 1. **Design in 16:9 Aspect Ratio**
    - Your game **must be designed in a 16:9 aspect ratio** to ensure optimal viewing across different screen sizes.
