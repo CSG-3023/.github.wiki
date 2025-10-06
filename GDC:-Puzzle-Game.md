@@ -7,7 +7,7 @@ In this assignment, you will design and develop a puzzle game that challenges pl
 The game should feature puzzles that require players to complete tasks or actions to progress. Puzzles should not be combat-based.
 
 ### Game Structure
-- **One Playable Level:** Should present unique challenges.
+- **Two Playable Levels:** Each level should introduce a distinct puzzle concept or variation.
 - **Start Scene:** Introduce the game concept and mechanics.
 - **End Scene:** Provide a satisfying conclusion to the game.
 - **Art Assets:** You may use pre-made art assets (from online sources or personal libraries) to enhance visual presentation.
@@ -69,12 +69,13 @@ Once you have a solid understanding of how your puzzle game will work, it's time
    - These mechanics should drive core gameplay and puzzle interaction.
    - See [**required game mechanics**](https://github.com/CSG-3023/.github/wiki/GDC:-Puzzle-Game-:jigsaw:#%EF%B8%8F-required-game-mechanics) above
 
-1. **Design in 16:9 Aspect Ratio**
+2. **Design in 16:9 Aspect Ratio**
    - Your game **must be designed in a 16:9 aspect ratio** to ensure optimal viewing across different screen sizes.
 
-3. **One Playable Levels**
-   - Your game must have **one playable level**.
-     - Level should introduce unique puzzles or challenges that require different problem-solving approaches from the player.
+3. **Two Playable Levels**
+   - Your game must have **two distinct playable levels**.
+     - Each level should introduce unique puzzles or challenges that require different problem-solving approaches from the player.
+     - Ensure that these levels progressively increase in difficulty or complexity, offering a variety of puzzle mechanics.
 
 4. **Start Scene**
    - Create a **Start Scene** that introduces the player to the game, its concept, and basic controls.
