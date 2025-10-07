@@ -18,7 +18,7 @@ The game should feature puzzles that require players to complete tasks or action
 - **Reward:** Create a sense of progress through visual feedback, sounds, or animations when players complete objectives.
 - **Avoid Mazes:** Avoid using mazes as they often lead to complications, especially in 3D environments. Think creatively about your puzzle design beyond traditional maze concepts.
 
-## Required Game Mechanics
+## ⚙️ Required Game Mechanics
 
 Your game must include the following mechanics and components from prior lessons:
 
