@@ -87,7 +87,7 @@ Once you have a solid understanding of how your puzzle game will work, it's time
 
 1. **Implement Required Game Mechanics**
    - These mechanics should drive core gameplay and puzzle interaction.
-   - See [**required game mechanics**](GDC‐PuzzleGame#%EF%B8%8F-required-game-mechanics) above
+   - See [**required game mechanics**](GDC01-PuzzleGame#%EF%B8%8F-required-game-mechanics) above
 
 2. **Design in 16:9 Aspect Ratio**
    - Your game **must be designed in a 16:9 aspect ratio** to ensure optimal viewing across different screen sizes.
