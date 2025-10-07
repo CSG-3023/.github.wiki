@@ -11,7 +11,7 @@
 ## Game Concept:
 Apple Picker is a 2D action game where players control a basket to catch falling apples from a moving apple tree. The objective is to catch as many apples as possible before any apple falls off the screen. This game is a simplified version of the classic *Kaboom!*, featuring a single endless level and a limited number of baskets.
 
-## Game Level Requirements:
+## Game Level Features:
 - **Minimum of 1 game level**.
 - **Heads Up Display (HUD)** that displays both high and current scores.
 - **Menu and End Scene** will also be included in the final game build.
