@@ -50,18 +50,18 @@ Your game must include the following mechanics and components from prior lessons
 
 Beyond the required game mechanics, your project must follow professional coding, documentation, and project management practices. These include:
 
-## Class and Script Standards
+## Class and Asset Standards
 - Use the **CSG script template** for creating new classes.
 - Update **documentation comments** on each class to explain its purpose and usage.
 - Include **proper inline comments** to clarify logic in methods.
-- Name classes according to **C# class naming conventions**.
-- Name assets (prefabs, sprites, materials, etc.) consistently using **game asset naming guidelines**.
-- Follow coding standards for readability and maintainability: *Student-Friendly Guide to Game Development Script Standards*.
+- Name classes according to **[C# class naming conventions](https://getcreativetoday.com/naming-c-classes-conventions-patterns-and-best-practices/)**.
+- Name assets (prefabs, sprites, materials, etc.) consistently using **[game asset naming guidelines](https://getcreativetoday.com/consistent-game-asset-naming-a-cross-engine-guide/)**.
+- Follow the **[Unity C# coding standards](https://getcreativetoday.com/student-friendly-guide-to-game-development-script-standards/)** for readability and maintainability.
 
 ## Version Control
 - Use a **Git repository** for your project.
 - Create **individual branches** for each feature or major change  
-  *(e.g., `player-movement`, `movable-objects`, `puzzle-logic`)*
+  *(e.g., `feature/player-controller`, `feature/movable-objects`, `feature/puzzle-logic`)*
 - Merge completed feature branches into the **main branch** after testing and review.
 - Include **meaningful commit messages** describing changes clearly.
 
@@ -74,6 +74,7 @@ Before starting development, complete a **Game Design Brief** to outline your ga
 1. **Develop Your Game Design Brief as a Wiki Page**
    - Complete a [**game design brief using the following template**](https://github.com/csg-utulsa/.github/wiki/Game-Brief-Template)
    - Write this brief as a [**wiki page**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis) in your project repository. [**See wiki instructions here**](https://github.com/csg-utulsa/.github/wiki/Github-Wikis). 
+   - **[Example Game Brief](https://github.com/CSG-3023/.github/wiki/01-Apple-Picker-Brief)**
 
 2. **Submit for Review**
    - The **game design brief is due before** the final game prototype
