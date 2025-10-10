@@ -125,7 +125,7 @@ We will be using **Unity 6.2** and the **25fa-sandbox** repository for this exer
    - Click **Overrides > Apply All** to save the prefab  
 
 
-4. Complete the [**CHARACTER CONTROLLER CHALLENGE**](https://github.com/ProfessorAkram/unity-movement-basics/blob/main/docs/unity-object-contoller.md) tutorial.
+4. Complete the [**CHARACTER CONTROLLER CHALLENGE**](https://github.com/ProfessorAkram/Unity-Programming/blob/main/02-Transform-Movement/character-controller.md) tutorial.
 
 5. **While working through the tutorial:**  
    - Update **documentation comments** with your revisions  
