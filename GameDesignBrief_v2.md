@@ -1,5 +1,5 @@
-# Assignment Title 
-#### 🗂️ Assignment Type  | ➡️ Production Stage 
+# Game Brief - Version 2.0
+#### 🗂️ Game Documentation  | ➡️ Pre-Production / Iteration
 
 > In the game industry, it's common for projects to evolve during development, often straying from the initial plan. This is why design documents of any kind are considered living documents. They are continuously updated to reflect the direction the project takes. As projects progress, new insights are gained, challenges arise, and features are tweaked, leading to ongoing changes in the documentation. This reflects the reality of game development, where the design often evolves far beyond the initial vision. By updating their briefs to match the direction of their prototypes, students will learn how to keep their documentation aligned with the current state of the project, just as they would in a professional development environment.
 
@@ -9,8 +9,8 @@ In this assignment, you will revisit your initial **Game Design Brief** and upda
 
 >[!IMPORTANT]
 > Assignment Deliverables
-> - [ ] Game Design Brief V. 2.00  (wiki page)
-> - [ ] Git Wiki Link
+> - [ ] Wiki Page - Game Design Brief Version 2.0
+> - [ ] URL - Link to Wiki Page
 
 
 ## 📝 ASSIGNMENT INSTRUCITONS
@@ -20,7 +20,7 @@ In this assignment, you will revisit your initial **Game Design Brief** and upda
 - Reflect on any changes to the core mechanics, gameplay flow, level progression, or visuals that occurred during the prototyping phase.
 
 ### 2. Update Your Game Design Brief
-  - Create a new wikie page for your Game Design Brief name it 
+  - Create a new wiki page for your Game Design Brief, name it 
   - Example: Playtest and refine the rules based on feedback.
 
 
