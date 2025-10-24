@@ -9,12 +9,16 @@
 ## 🔎 Overview
 Update the Game Design Brief to reflect changes in the prototype. Adjust gameplay loop, puzzle mechanics, and add screenshots of the prototype. Ensure the document accurately represents the current state of the game.
 
->[!IMPORTANT]
-> #### ASSIGNMENT DELIVERABLES
-> - [ ] **Wiki Page** - **`Game Design Brief – V2.0`**
-> - [ ] **URL** - Link to Wiki Page
-
 #
+
+>[!WARNING]
+> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Assignment-Guidelines)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
+#
+#### 📂 ASSIGNMENT DELIVERABLES
+- [ ] **Wiki Page** - **`Game Design Brief – V2.0`**
+- [ ] **URL** - Link to Wiki Page
+
+---
 
 ## 📝 ASSIGNMENT INSTRUCITONS
 
@@ -28,6 +32,8 @@ Update the Game Design Brief to reflect changes in the prototype. Adjust gamepla
 - Rewrite your game design brief to reflect the game that you actually produced
 - Ensure that it follows the **[Game Design Brief](https://github.com/csg-utulsa/.github/wiki/Game-Brief-Template)** template
 - Include **screenshots** demonstrating the current state of the game.
+
+---
 
 ## 📤 SUBMITION DETAILS
 
