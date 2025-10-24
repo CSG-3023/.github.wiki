@@ -1,4 +1,4 @@
-# Game Design Brief Revision
+# Update Game Design Brief
 
 > In the game industry, projects evolve during development and often diverge from the initial plan. Design documents are **living documents** that reflect ongoing changes in gameplay, mechanics, and features. Game Designers will regularly **revise documentation to stay aligned with the current state of the project**.
 
