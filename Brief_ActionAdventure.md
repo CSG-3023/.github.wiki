@@ -13,7 +13,10 @@ This project challenges you to design and develop a small **but polished Action-
 The prototype should demonstrate your understanding of **Unity programming principles**, **object-oriented design**, **feature interaction**, and team collaboration.
 
 Your game should include **exploration, interaction,** and **simple combat or challenge mechanics**, allowing multiple features to work together seamlessly. It should be **playable, creative,** and **technically sound**, reflecting professional coding and documentation standards.
- 
+
+#
+>[!WARNING]
+> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Assignment-Guidelines)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
 #
 
 ## 📣 Creative Direction
@@ -82,10 +85,11 @@ To simulate a professional studio workflow, you will maintain **consistent codin
 ## 🗂️ Deliverables
 | Deliverable             | Description                      |
 | ----------------------- | -------------------------------- | 
-| **Game Concept Document**   | _See Create a Game Concept Document_ |
-| **Project Management Board**   | _See Manage Project Board_ |
-| **Rapid Prototype**     | Functional core loop with player control, NPC interactions, and one test level.  |
-| **Draft Prototype**     | Two levels with spawning, object pooling, menus, UI Toolkit integration. |
-| **Asset List Document**   | _[See Create a Asset List Document](https://github.com/csg-utulsa/.github/wiki/Assignment_AssetList)_ |
-| **Final Prototype**    | Polished, optimized prototype with fully integrated features, Git repo, and Web build. |
-| **Updated Game Concept**   | _See Update Game Concept Document_ |
+| **Game Concept Document**   | **[Create a Game Concept Document]()** |
+| **Project Management Board**   | **[Manage Project Board]()**|
+| **Rapid Prototype**     | Functional core loop with player control, physics, and one level.  |
+| **Draft Prototype**     | Two levels, puzzle logic, menus, and UI. |
+| **Asset List Document**   | **[Create a Asset List Document](https://github.com/csg-utulsa/.github/wiki/Assignment_AssetList)** |
+| **Technical Brief**   | **[Develop a Technical Brief]()** |
+| **Final Prototype**    | - Polished prototype with full documentation.<br> - **Updated Wiki** to reflect the final prototype.<br> - Updated and pushed to **Main** branch in GitHub repo. <br> - Exported as **Web build**. <br> - **[Submitted to Itch.io](https://sites.utulsa.edu/csg/assignments/itch-io/#_Submitting_to_Itchio)** |
+
