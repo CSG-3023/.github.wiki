@@ -3,7 +3,7 @@
 
 - **Studio Department:** Development
 - **Project Type:** Internal Prototype
-- **Project Duration:** 2 Weeks
+- **Project Duration:** 4 Weeks
 
 ---
 
