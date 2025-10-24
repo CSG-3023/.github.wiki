@@ -86,5 +86,4 @@ To simulate a professional studio workflow, you will maintain **consistent codin
 | **Rapid Prototype**     | Functional core loop with player control, physics, and one level.  |
 | **Draft Prototype**     | Two levels, puzzle logic, menus, and UI. |
 | **Asset List Document**   | [Create a Asset List Document](https://github.com/csg-utulsa/.github/wiki/Assignment_AssetList) |
-| **Final Prototype**    | - Polished prototype with full documentation.<br> - Updated and pushed to **Main** branch in GitHub repo. <br> - Exported as **Web build**. <br> - **[Submitted to Itch.io](https://sites.utulsa.edu/csg/assignments/itch-io/#_Submitting_to_Itchio)** |
-| **Updated Game Concept**   | Update Game Concept Document |
+| **Final Prototype**    | - Polished prototype with full documentation.<br> - **Updated Wiki** to reflect the final prototype.<br> - Updated and pushed to **Main** branch in GitHub repo. <br> - Exported as **Web build**. <br> - **[Submitted to Itch.io](https://sites.utulsa.edu/csg/assignments/itch-io/#_Submitting_to_Itchio)** |
