@@ -14,6 +14,9 @@ The final product should be **playable, creative,** and **technically sound**, r
 
 Your puzzle should **encourage problem-solving**, **experimentation**, and **mastery**, appealing to a young audience motivated by challenge and accomplishment.
  
+# 
+>[!WARNING]
+> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Assignment-Guidelines)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
 #
 
 ## 📣 Creative Direction
