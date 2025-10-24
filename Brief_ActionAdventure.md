@@ -84,8 +84,8 @@ To simulate a professional studio workflow, you will maintain **consistent codin
 | ----------------------- | -------------------------------- | 
 | **Game Concept Document**   | _See Create a Game Concept Document_ |
 | **Project Management Board**   | _See Manage Project Board_ |
-| **Rapid Prototype**     | Functional core loop with player control, physics, and one level.  |
-| **Draft Prototype**     | Two levels, puzzle logic, menus, and UI. |
+| **Rapid Prototype**     | Functional core loop with player control, NPC interactions, and one test level.  |
+| **Draft Prototype**     | Two levels with spawning, object pooling, menus, UI Toolkit integration. |
 | **Asset List Document**   | _[See Create a Asset List Document](https://github.com/csg-utulsa/.github/wiki/Assignment_AssetList)_ |
-| **Final Prototype**    | Polished prototype with full documentation, Git repo, and project reflection. |
+| **Final Prototype**    | Polished, optimized prototype with fully integrated features, Git repo, and Web build. |
 | **Updated Game Concept**   | _See Update Game Concept Document_ |
