@@ -1,12 +1,17 @@
 # 📋 RUBRIC: Game Design Challenges 
-| Area                    | Description                                                                                                               |
-|-------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| **Game Functionality**  | Evaluates whether the systems, inputs, and logic work together correctly to create a playable and consistent experience.  |
 
-| Example Evidence                                                                                                                                                                                                                                                                                                                                                                                                |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| - Player can move and interact as intended without bugs <br> - Scoring and win/loss conditions trigger correctly <br> - No actions or inputs cause the game to freeze or crash <br> - Game state transitions occur as expected (menu → gameplay → results) <br> - Timers, cooldowns, or counters update correctly and consistently <br> - Collision, physics, or other system mechanics behave as designed <br> |
+### 1. Game Functionality:  
+_Evaluates whether the systems, inputs, and logic work together correctly to create a playable and consistent experience._
 
+#### Example Evidence                                                                                                                                                              
+- Player can move and interact as intended without bugs
+- Scoring and win/loss conditions trigger correctly
+- No actions or inputs cause the game to freeze or crash
+- Game state transitions occur as expected (menu → gameplay → results)
+- Timers, cooldowns, or counters update correctly and consistently
+- Collision, physics, or other system mechanics behave as designed <br> |
+
+# 
 
 
 
