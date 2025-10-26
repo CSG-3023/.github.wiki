@@ -75,7 +75,7 @@ To simulate a professional studio workflow, you will maintain **consistent codin
 | **Comments** | - Every class must include [documentation comments](https://getcreativetoday.com/student-friendly-guide-to-game-development-script-standards/#documentation-comments) <br> - Every method must include a **summary** comment explaining its usage.                                                                           |
 | **Inline Comments**        | Add comments to **clarify non-obvious logic**.                                                                                                |
 | **Naming Conventions**     | Follow our [C# naming conventions](https://getcreativetoday.com/naming-c-classes-conventions-patterns-and-best-practices/) and [asset naming](https://getcreativetoday.com/consistent-game-asset-naming-a-cross-engine-guide/) guidelines.                                                                |
-| **Version Control**        | - **Use Github** <br> - Create separate branches per feature (e.g., `feature/player-controller`, `feature/puzzle-logic`) <br> - Use meaningful [commit messages](https://getcreativetoday.com/commit-with-confidence-naming-conventions-for-git/). |
+| **Version Control**        | - **Use Github** <br> - Create separate branches per feature (e.g., `feature/player-controller`, `feature/puzzle-logic`) <br> - Use meaningful [commit messages](https://getcreativetoday.com/commit-with-confidence-naming-conventions-for-git/). <br> - Merge completed feature branches into the **main branch** after testing and review. |
 
 #
 
