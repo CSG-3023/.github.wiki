@@ -9,10 +9,18 @@ _Evaluates whether the systems, inputs, and logic work together correctly to cre
 - No actions or inputs cause the game to freeze or crash
 - Game state transitions occur as expected (menu → gameplay → results)
 - Timers, cooldowns, or counters update correctly and consistently
-- Collision, physics, or other system mechanics behave as designed <br> |
+- Collision, physics, or other system mechanics behave as designed
 
-# 
+#
 
+### 1.1 Code Quality: 
+_Evaluates the readability, structure, and maintainability of the code, including adherence to modular design and clear separation of responsibilities (SRP)._
+- Methods clearly responsible for a single task (SRP)  <br> - No nested if-statements beyond 2 levels
+- Update loops or functions not cluttered with multiple unrelated tasks
+- Separate methods for calculations or comparisons that return conditions
+- Clear naming: nouns for classes, verbs for methods, questions for bools
+- Encapsulation enforced (majority of variables private)
+- Serialized fields with tooltips used for inspector-visible fields |
 
 
 
