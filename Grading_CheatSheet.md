@@ -172,6 +172,6 @@ public class MoveTransform : MonoBehaviour
 #### 💡 Why This Is Better
 - **XML-style comments:** Compatible with Unity’s IntelliSense and documentation tools.
 - **Explains purpose, not just action:** Describes what the method does and how to use it.
-- **Tags (<summary>, <param>):** Improve clarity and professional polish.
+- **Tags (`<summary>`, `<param>`):** Improve clarity and professional polish.
 - **Tooltips:** Provide in-Editor context for serialized fields and act as a comment in code.
 - **Revision history (in header):** Tracks ownership and updates for maintainability.
