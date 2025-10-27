@@ -31,6 +31,8 @@ public class Player : MonoBehaviour
 }
 
 ```
+While the code above is technically functional, it does not implement good coding practices.
+
 #
 
 ### ✅ Good Code Example
