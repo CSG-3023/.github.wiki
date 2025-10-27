@@ -81,7 +81,7 @@ public class PlayerMovement : MonoBehaviour
 - **Single Responsibility:** Each method has a clear purpose.
 - **Encapsulation:** Uses private fields with public properties for controlled access. Use `[SerializeField]` for inspector access.
 - **Naming:** Descriptive and consistent (`_isMoving`, not `move`).
-- **Constants & Validation:** Defines MAX_SPEED and clamps values to prevent invalid states.
+- **Constants & Validation:** Defines `MAX_SPEED` and clamps values to prevent invalid states.
 - **Readability:** Flat structure, minimal nesting, and spacing aid comprehension.
 - **Reusability:** Modular and easily extended for future features.
 
