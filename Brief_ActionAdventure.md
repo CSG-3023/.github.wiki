@@ -27,7 +27,7 @@ Your game should include **exploration, interaction,** and **simple combat or ch
 | **Platform**                | Web (Unity WebGL build)                                                         |
 | **Target Audience**         | Ages 10–16; middle/early high school range, who enjoy casual action and adventure games         |
 | **[Player Motivation](https://quanticfoundry.com/gamer-motivation-model/#iLightbox[1e79b2f7eec11b7d633]/0)**       | Motivated by exploration, mastery, and excitement |
-| **Player Experience Goals** | Players discover new areas, solve achievable challenges, and see clear results from their actions.   |
+| **Player Experience Goals** | Players will explore varied environments, tackle challenges that test their skills, and experience fast-paced, <br> surprising moments that keep the gameplay exciting.   |
 
 #### Creative Challenge:
 Design a playable prototype that integrates **movement**, **spawning**, **NPC interactions**, and **game state management**. Keep **scope realistic**: small levels, simple mechanics, focus on **team-based feature integration**.
