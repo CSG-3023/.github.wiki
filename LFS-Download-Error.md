@@ -14,6 +14,7 @@ Run these commands on your current branch. **Do not switch branches first.**
 
 ### 2. Fetch Valid LFS Objects
 `git lfs fetch -X "Sandbox-Unity/Assets/TutorialInfo/Icons/*"`
+
 `git lfs checkout`
 
 ### 3. Check Status
