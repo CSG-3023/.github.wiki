@@ -1,5 +1,5 @@
 # Git LFS Recovery
-<img width="1064" height="113" alt="repo-error" src="https://github.com/user-attachments/assets/dadbd627-6716-4bf0-afdf-2b140a5c0605" />
+<img width="720" height="auto" alt="repo-error" src="https://github.com/user-attachments/assets/dadbd627-6716-4bf0-afdf-2b140a5c0605" />
 
 ## Why This Is Happening
 
