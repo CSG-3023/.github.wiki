@@ -12,25 +12,21 @@ Run these commands on your current branch. **Do not switch branches first.**
 ### 1. Initialize LFS
 `git lfs install --force`
 
-### 2. Fetch Valid LFS Objects
-`git lfs fetch -X "Sandbox-Unity/Assets/TutorialInfo/Icons/*"`
+### 2. Force-Add the Physical Binary File
+`git add -f "Sandbox-Unity/Assets/TutorialInfo/Icons/URP.png"`
 
-`git lfs checkout`
+### 3. Commit the Restored Payload
+`git commit -m "fix: restore missing LFS binary payload for URP.png"`
 
-### 3. Check Status
-`git status`
+### 4. Push LFS Binaries to Remote
+`git lfs push origin --all`
 
-### 4. Unstage Deletions
-`git restore --staged .`
+### 5. Push Commit to Remote Branch
+`git push origin feat/Level-Design`
 
-### 5. Temporarily Exclude PNG Downloads
-`git config lfs.fetchexclude "*.png"`
+### 6. Pull Assets on New Clones
+`git pull origin main`
+`git lfs pull`
 
-### 6. Restore Working Tree
-`git restore .`
-
-### 7. Remove Temporary Exclusion
-`git config --unset lfs.fetchexclude`
-
-### 8. Verify
+### 7. Verify
 `git status`
