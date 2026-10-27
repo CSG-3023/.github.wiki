@@ -1,6 +1,6 @@
 # 💻 Code Quality Cheat Sheet
 All classes should adhere to the following standards: 
-- Implement C# coding standards (_[See standards](https://getcreativetoday.com/student-friendly-guide-to-game-development-script-standards/)_)
+- Implement C# coding standards
 - Proper Encapsulation
 - Methods follow the **Single Responsibility Principle (SRP)**
 - Nested ifs ≤ 2
@@ -9,7 +9,7 @@ All classes should adhere to the following standards:
 ### ❌ Bad Code Example
 
 ```csharp
-public class Player : MonoBehaviour
+public class Player: MonoBehaviour
 {
     public float spd = 10;
     public Vector3 dir;
